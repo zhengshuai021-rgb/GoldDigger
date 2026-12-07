@@ -1,0 +1,14 @@
+{
+  "__version__": "1.0.6",
+  "general": {
+    "startScene": {
+      "uuid": "da5723b4-1324-4c55-b344-5b60ed5dac6d"
+    },
+    "designResolution": {
+      "width": 1280,
+      "height": 720,
+      "fitWidth": false,
+      "fitHeight": true
+    }
+  }
+}

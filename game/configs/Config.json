@@ -1,0 +1,11 @@
+{
+    "headRow": 2,
+    "round": true,
+    "format": true,
+    "ignoreEmpty": true,
+    "srcFolder": "/excel",
+    "destFolder": "/json",
+    "tsFolder": "/ts",
+    "skipCommon": true,
+    "dictTables": ["aiDifficulty", "item", "skill", "terrain"]
+}

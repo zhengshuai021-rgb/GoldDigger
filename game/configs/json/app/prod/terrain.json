@@ -1,0 +1,101 @@
+{
+    "classic": {
+        "name": "经典金矿洞",
+        "beltVx": 0.0,
+        "beltY1": 0.0,
+        "beltY2": 0.0,
+        "magnetR": 0.0,
+        "lavaMaxH": 0.0,
+        "lavaW": 0.0,
+        "ghostCycle": 0.0,
+        "ghostVisible": 0.0
+    },
+    "belt": {
+        "name": "传送带矿道",
+        "beltVx": 90.0,
+        "beltY1": -60.0,
+        "beltY2": -190.0,
+        "magnetR": 0.0,
+        "lavaMaxH": 0.0,
+        "lavaW": 0.0,
+        "ghostCycle": 0.0,
+        "ghostVisible": 0.0
+    },
+    "ice": {
+        "name": "冰封雪窟",
+        "beltVx": 0.0,
+        "beltY1": 0.0,
+        "beltY2": 0.0,
+        "magnetR": 0.0,
+        "lavaMaxH": 0.0,
+        "lavaW": 0.0,
+        "ghostCycle": 0.0,
+        "ghostVisible": 0.0
+    },
+    "lava": {
+        "name": "熔岩裂谷",
+        "beltVx": 0.0,
+        "beltY1": 0.0,
+        "beltY2": 0.0,
+        "magnetR": 0.0,
+        "lavaMaxH": 180.0,
+        "lavaW": 72.0,
+        "ghostCycle": 0.0,
+        "ghostVisible": 0.0
+    },
+    "magnet": {
+        "name": "磁力矿区",
+        "beltVx": 0.0,
+        "beltY1": 0.0,
+        "beltY2": 0.0,
+        "magnetR": 105.0,
+        "lavaMaxH": 0.0,
+        "lavaW": 0.0,
+        "ghostCycle": 0.0,
+        "ghostVisible": 0.0
+    },
+    "ghost": {
+        "name": "幽灵宝库",
+        "beltVx": 0.0,
+        "beltY1": 0.0,
+        "beltY2": 0.0,
+        "magnetR": 0.0,
+        "lavaMaxH": 0.0,
+        "lavaW": 0.0,
+        "ghostCycle": 4.8,
+        "ghostVisible": 3.2
+    },
+    "space": {
+        "name": "太空陨石带",
+        "beltVx": 0.0,
+        "beltY1": 0.0,
+        "beltY2": 0.0,
+        "magnetR": 0.0,
+        "lavaMaxH": 0.0,
+        "lavaW": 0.0,
+        "ghostCycle": 0.0,
+        "ghostVisible": 0.0
+    },
+    "deepsea": {
+        "name": "深海遗迹",
+        "beltVx": 0.0,
+        "beltY1": 0.0,
+        "beltY2": 0.0,
+        "magnetR": 0.0,
+        "lavaMaxH": 0.0,
+        "lavaW": 0.0,
+        "ghostCycle": 0.0,
+        "ghostVisible": 0.0
+    },
+    "desert": {
+        "name": "沙漠秘藏",
+        "beltVx": 0.0,
+        "beltY1": 0.0,
+        "beltY2": 0.0,
+        "magnetR": 0.0,
+        "lavaMaxH": 0.0,
+        "lavaW": 0.0,
+        "ghostCycle": 0.0,
+        "ghostVisible": 0.0
+    }
+}

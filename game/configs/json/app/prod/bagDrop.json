@@ -1,0 +1,49 @@
+{
+    "bagDrop": [
+        {
+            "id": "money",
+            "weight": 55,
+            "moneyMin": 200,
+            "moneyMax": 800,
+            "luckMin": 550,
+            "luckMax": 800,
+            "desc": "直接获得随机金额"
+        },
+        {
+            "id": "dyn",
+            "weight": 15,
+            "moneyMin": 0,
+            "moneyMax": 0,
+            "luckMin": 0,
+            "luckMax": 0,
+            "desc": "获得炸药x1"
+        },
+        {
+            "id": "strength",
+            "weight": 12,
+            "moneyMin": 0,
+            "moneyMax": 0,
+            "luckMin": 0,
+            "luckMax": 0,
+            "desc": "获得大力药水x1(15秒拉速+60%)"
+        },
+        {
+            "id": "shield",
+            "weight": 10,
+            "moneyMin": 0,
+            "moneyMax": 0,
+            "luckMin": 0,
+            "luckMax": 0,
+            "desc": "获得霸体护盾(2次免打落)"
+        },
+        {
+            "id": "jammer",
+            "weight": 8,
+            "moneyMin": 0,
+            "moneyMax": 0,
+            "luckMin": 0,
+            "luckMax": 0,
+            "desc": "获得电磁干扰器(3秒AI紊乱)"
+        }
+    ]
+}

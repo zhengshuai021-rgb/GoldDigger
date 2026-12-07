@@ -1,0 +1,64 @@
+{
+    "bubble": [
+        {
+            "id": "knock1",
+            "scene": "knock",
+            "text": "这是我的! 😤",
+            "weight": 40
+        },
+        {
+            "id": "knock2",
+            "scene": "knock",
+            "text": "手下败将 🤜",
+            "weight": 30
+        },
+        {
+            "id": "knock3",
+            "scene": "knock",
+            "text": "矿场无情人无情",
+            "weight": 15
+        },
+        {
+            "id": "knock4",
+            "scene": "knock",
+            "text": "谢谢馈赠 😜",
+            "weight": 15
+        },
+        {
+            "id": "grabRare",
+            "scene": "grabRare",
+            "text": "谢啦兄弟 😎",
+            "weight": 100
+        },
+        {
+            "id": "grabHeavy",
+            "scene": "grabHeavy",
+            "text": "救命太重了 😭",
+            "weight": 100
+        },
+        {
+            "id": "deliverHigh",
+            "scene": "deliverHigh",
+            "text": "美滋滋 😝",
+            "weight": 100
+        },
+        {
+            "id": "deliverLow",
+            "scene": "deliverLow",
+            "text": "就这? 😑",
+            "weight": 100
+        },
+        {
+            "id": "jam",
+            "scene": "jammed",
+            "text": "信号不好... 📡",
+            "weight": 100
+        },
+        {
+            "id": "stolenOrb",
+            "scene": "orbStolen",
+            "text": "抢到了 😎",
+            "weight": 100
+        }
+    ]
+}

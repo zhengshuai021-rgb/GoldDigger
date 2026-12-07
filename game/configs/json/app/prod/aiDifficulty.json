@@ -1,0 +1,47 @@
+{
+    "low": {
+        "name": "低难度·休闲娱乐",
+        "readProb": 0.2,
+        "reactMin": 0.45,
+        "reactMax": 0.7,
+        "knockValue": 600,
+        "interceptErrDeg": 8.0,
+        "aimErrDeg": 7.0,
+        "greedy": 0.15,
+        "idleMin": 1.5,
+        "idleMax": 3.0,
+        "mistakeRate": 0.25,
+        "altarStealProb": 0.0,
+        "desc": "常勾石头，打偏率高，只打钻石级目标"
+    },
+    "mid": {
+        "name": "中难度·标准竞技",
+        "readProb": 0.55,
+        "reactMin": 0.18,
+        "reactMax": 0.35,
+        "knockValue": 400,
+        "interceptErrDeg": 3.5,
+        "aimErrDeg": 4.0,
+        "greedy": 0.6,
+        "idleMin": 0.9,
+        "idleMax": 2.0,
+        "mistakeRate": 0.1,
+        "altarStealProb": 0.0,
+        "desc": "优先钻石金块，较准的拦截"
+    },
+    "high": {
+        "name": "高难度·地狱塑料队友",
+        "readProb": 0.9,
+        "reactMin": 0.03,
+        "reactMax": 0.1,
+        "knockValue": 250,
+        "interceptErrDeg": 0.8,
+        "aimErrDeg": 1.0,
+        "greedy": 0.95,
+        "idleMin": 0.1,
+        "idleMax": 0.5,
+        "mistakeRate": 0.02,
+        "altarStealProb": 0.4,
+        "desc": "读指令几乎必触发，指哪打哪，祭坛还会抢技能"
+    }
+}

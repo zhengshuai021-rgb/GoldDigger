@@ -1,0 +1,142 @@
+{
+    "goldS": {
+        "name": "小金块",
+        "r": 16,
+        "value": 100,
+        "weight": 1.0,
+        "desc": "基础收益"
+    },
+    "goldM": {
+        "name": "中金块",
+        "r": 26,
+        "value": 250,
+        "weight": 2.5,
+        "desc": "性价比稳定"
+    },
+    "goldL": {
+        "name": "大金块",
+        "r": 40,
+        "value": 500,
+        "weight": 5.0,
+        "desc": "极易成为打落目标"
+    },
+    "rockS": {
+        "name": "小石头",
+        "r": 20,
+        "value": 15,
+        "weight": 3.0,
+        "desc": "障碍物，可被穿石钻头穿透"
+    },
+    "rockL": {
+        "name": "大石头",
+        "r": 34,
+        "value": 30,
+        "weight": 6.0,
+        "desc": "建议炸掉"
+    },
+    "diamond": {
+        "name": "钻石",
+        "r": 12,
+        "value": 600,
+        "weight": 0.5,
+        "desc": "四人必争"
+    },
+    "bag": {
+        "name": "幸运袋",
+        "r": 20,
+        "value": 0,
+        "weight": 1.5,
+        "desc": "开出随机奖励，见 bagDrop 表"
+    },
+    "mole": {
+        "name": "奔跑地鼠",
+        "r": 18,
+        "value": 50,
+        "weight": 0.8,
+        "desc": "横向移动，25%概率叼钻(价值650)"
+    },
+    "tnt": {
+        "name": "炸药桶",
+        "r": 22,
+        "value": 0,
+        "weight": 0.0,
+        "desc": "触碰引爆，半径110px内物品全毁"
+    },
+    "chest": {
+        "name": "大宝箱",
+        "r": 36,
+        "value": 1000,
+        "weight": 7.0,
+        "desc": "高价值重型宝箱，单钩抓取"
+    },
+    "orb": {
+        "name": "技能球",
+        "r": 24,
+        "value": 0,
+        "weight": 0.3,
+        "desc": "技能祭坛的漂浮球"
+    },
+    "lavaPillar": {
+        "name": "熔岩柱",
+        "r": 30,
+        "value": 0,
+        "weight": 0.0,
+        "desc": "岩浆关：打碎掉出钻石"
+    },
+    "propRocket": {
+        "name": "火箭推进器",
+        "r": 20,
+        "value": 0,
+        "weight": 0.5,
+        "desc": "太空正增益：出钩加速+燃料条"
+    },
+    "propUfo": {
+        "name": "外星飞碟",
+        "r": 24,
+        "value": 0,
+        "weight": 0.5,
+        "desc": "太空负增益：光锥打包金矿飞离"
+    },
+    "propHarpoon": {
+        "name": "鱼叉枪",
+        "r": 18,
+        "value": 0,
+        "weight": 0.8,
+        "desc": "深海正增益：3次折射抓取"
+    },
+    "propOctopus": {
+        "name": "章鱼",
+        "r": 22,
+        "value": 0,
+        "weight": 1.0,
+        "desc": "深海负增益：墨汁遮屏5秒"
+    },
+    "propScarab": {
+        "name": "金甲虫",
+        "r": 16,
+        "value": 0,
+        "weight": 0.6,
+        "desc": "沙漠正增益：3次自动寻矿"
+    },
+    "propMummy": {
+        "name": "木乃伊僵尸",
+        "r": 30,
+        "value": 0,
+        "weight": 2.0,
+        "desc": "沙漠负增益：全员禁锢5秒"
+    },
+    "propTransmute": {
+        "name": "钻石之手",
+        "r": 18,
+        "value": 0,
+        "weight": 0.5,
+        "desc": "岩浆正增益：3次点物成钻"
+    },
+    "propWorm": {
+        "name": "岩浆虫",
+        "r": 18,
+        "value": 0,
+        "weight": 0.6,
+        "desc": "岩浆负增益：10秒钩子蜿蜒"
+    }
+}
