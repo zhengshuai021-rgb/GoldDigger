@@ -1,0 +1,34 @@
+{
+    "version": "1.0.1",
+    "data": {
+        "paths": [
+            "scenes",
+            "scripts",
+            "scripts\\core",
+            "scripts\\data",
+            "scripts\\game",
+            "scripts\\ui",
+            "scripts\\Main.ts",
+            "scripts\\core\\Events.ts",
+            "scripts\\core\\Mathx.ts",
+            "scripts\\core\\Rng.ts",
+            "scripts\\core\\Sfx.ts",
+            "scripts\\data\\Config.ts",
+            "scripts\\game\\AI.ts",
+            "scripts\\game\\Effects.ts",
+            "scripts\\game\\Hook.ts",
+            "scripts\\game\\ItemView.ts",
+            "scripts\\game\\LevelState.ts",
+            "scripts\\game\\Models.ts",
+            "scripts\\game\\Terrain.ts",
+            "scripts\\ui\\AltarScreen.ts",
+            "scripts\\ui\\LevelScreen.ts",
+            "scripts\\ui\\MatchScreen.ts",
+            "scripts\\ui\\MinerView.ts",
+            "scripts\\ui\\Screens.ts",
+            "scripts\\ui\\SpecialScenery.ts",
+            "scripts\\ui\\UiKit.ts",
+            "scenes\\main.scene"
+        ]
+    }
+}

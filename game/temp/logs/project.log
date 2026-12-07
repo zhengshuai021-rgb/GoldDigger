@@ -1,0 +1,33 @@
+2026-12-7 10:54:34 - log: Load engine in C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine
+2026-12-7 10:54:34 - log: Register native engine in C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine\native
+2026-12-7 10:54:35 - log: Request namespace: device-list
+2026-12-7 10:54:41 - log: [RB] extension loaded v0.1.17 sha256=2b29a44cdea974847be961a22b003fbf17f92c42f0a20d16cda76b9eab7a88a1 path=C:\Users\ThinkPad\.CocosCreator\builtin-extensions\3.8.8\runtime-bridge
+2026-12-7 10:54:47 - warn: 构建参数 mainBundleCompressionType (merge_dep) 校验失败,  compression type(undefined) is invalid for this platform!, 将会使用默认值 "merge_dep"
+2026-12-7 10:54:48 - log: 2026-12-7 10:54:48 - log: Asset DB is paused with build!
+
+2026-12-7 10:54:48 - log: 2026-12-7 10:54:48 - log: creating executor ...
+
+2026-12-7 10:54:48 - log: 2026-12-7 10:54:48 - log: run build task 查询 Asset Bundle success in 212 ms√, progress: 14%
+
+2026-12-7 10:54:48 - log: 2026-12-7 10:54:48 - log: run build task 查询 Asset Bundle success in 5 ms√, progress: 19%
+
+2026-12-7 10:54:49 - log: 2026-12-7 10:54:49 - log: [buildPolyfillsCommand]enter sub process 30744, 9229, see: chrome://inspect/#devices
+
+2026-12-7 10:55:04 - log: 2026-12-7 10:55:04 - log: [buildScriptCommand]Number of non-entry chunks: 2
+
+2026-12-7 10:55:05 - log: 2026-12-7 10:55:04 - log: run build task 打包脚本 success in 16 s√, progress: 24%
+
+2026-12-7 10:55:05 - log: 2026-12-7 10:55:05 - log: run build task Build Assets success in 91 ms√, progress: 29%
+
+2026-12-7 10:55:05 - log: 2026-12-7 10:55:05 - log: run build task 整理部分构建选项内数据到 settings.json success in 5 ms√, progress: 31%
+
+2026-12-7 10:55:05 - log: 2026-12-7 10:55:05 - log: run build task 填充脚本数据到 settings.json success in 2 ms√, progress: 32%
+
+2026-12-7 10:55:05 - log: 2026-12-7 10:55:05 - log: run build task 整理部分构建选项内数据到 settings.json success in 7 ms√, progress: 34%
+
+2026-12-7 10:55:05 - log: 2026-12-7 10:55:05 - log: run build task 整理静态模板文件 success in 89 ms√, progress: 43%
+
+2026-12-7 10:55:05 - log: 2026-12-7 10:55:05 - log: run build task 给所有的资源加上 MD5 后缀 success in 3 ms√, progress: 56%
+
+2026-12-7 10:55:06 - log: 2026-12-7 10:55:06 - log: Asset DB is resume!
+

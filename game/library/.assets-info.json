@@ -1,0 +1,195 @@
+{
+  "version": "1.0.1",
+  "map": {
+    "scenes": {
+      "time": 1796122265153.7625,
+      "uuid": "84f0879e-8fa9-47a2-92a0-fdfa8fe8c036"
+    },
+    "scripts": {
+      "time": 1796201880090.7632,
+      "uuid": "09693186-9cbc-49d9-b103-dd9cd32dcec7"
+    },
+    "scripts\\core": {
+      "time": 1796203479243.6868,
+      "uuid": "91c62c52-25a9-441a-aa2f-f995ea21a724"
+    },
+    "scripts\\data": {
+      "time": 1796264542454.7249,
+      "uuid": "a017378a-d2a5-4261-a5f5-227bc9f2a874"
+    },
+    "scripts\\game": {
+      "time": 1796266940755.61,
+      "uuid": "c1198354-d8b6-4df2-9841-81802fd506eb"
+    },
+    "scripts\\ui": {
+      "time": 1796276321894.829,
+      "uuid": "e92d8487-7849-4370-83cd-a1dff11a4540"
+    },
+    "scripts\\Main.ts": {
+      "time": 1796356792561.1516,
+      "uuid": "9e3431cc-5424-4d7f-ba3f-7168b2f04da5"
+    },
+    "scripts\\core\\Events.ts": {
+      "time": 1796120557688.8037,
+      "uuid": "6f424cfa-d7de-4903-a372-4dd475c2d9c1"
+    },
+    "scripts\\core\\Mathx.ts": {
+      "time": 1796203479241.2046,
+      "uuid": "e00e4130-d1ab-481c-b1c5-fa018c2eb860"
+    },
+    "scripts\\core\\Rng.ts": {
+      "time": 1796120557669.0083,
+      "uuid": "a2101a9b-9d24-41d4-a567-571fc1bc0b15"
+    },
+    "scripts\\core\\Sfx.ts": {
+      "time": 1796120576565.697,
+      "uuid": "1e828990-1634-48b4-bdd0-987bd00cf34c"
+    },
+    "scripts\\data\\Config.ts": {
+      "time": 1796363707315.454,
+      "uuid": "438cfc16-0cde-4927-86ba-3fdec6db032d"
+    },
+    "scripts\\game\\AI.ts": {
+      "time": 1796269350970.1167,
+      "uuid": "51e568e8-58a6-4fea-8a63-861dce014cbb"
+    },
+    "scripts\\game\\Effects.ts": {
+      "time": 1796363515549.242,
+      "uuid": "aefade16-18b6-40dc-ab1f-f441628085c2"
+    },
+    "scripts\\game\\Hook.ts": {
+      "time": 1796363590422.8545,
+      "uuid": "9f5bfc38-3d35-4f68-82d3-9a7ef3b611ea"
+    },
+    "scripts\\game\\ItemView.ts": {
+      "time": 1796354083390.671,
+      "uuid": "9ee21999-ad5d-419b-a045-596e9e229b93"
+    },
+    "scripts\\game\\LevelState.ts": {
+      "time": 1796354203774.6108,
+      "uuid": "469e5323-68bb-4bc0-a0b6-98dcfca2da14"
+    },
+    "scripts\\game\\Models.ts": {
+      "time": 1796371410012.8413,
+      "uuid": "6762cdba-bfb9-4655-8038-849c89e6627b"
+    },
+    "scripts\\game\\Terrain.ts": {
+      "time": 1796354128847.5237,
+      "uuid": "7920e527-82d8-49aa-94ec-77cead986ae8"
+    },
+    "scripts\\ui\\AltarScreen.ts": {
+      "time": 1796372421105.9304,
+      "uuid": "b67cfb05-1479-4972-a054-ba8c1a56fc65"
+    },
+    "scripts\\ui\\LevelScreen.ts": {
+      "time": 1796372421093.3818,
+      "uuid": "272e2220-f30f-47bd-b837-69186efffa8e"
+    },
+    "scripts\\ui\\MatchScreen.ts": {
+      "time": 1796297816910.3826,
+      "uuid": "ee99b600-116e-411c-a58e-77af56a1559e"
+    },
+    "scripts\\ui\\MinerView.ts": {
+      "time": 1796372435155.9248,
+      "uuid": "2fb4a42e-a643-4195-9ea4-53888064f2a3"
+    },
+    "scripts\\ui\\Screens.ts": {
+      "time": 1796121829722.4136,
+      "uuid": "efd94e98-a9dc-4d6c-86a6-1bd460bbc4fc"
+    },
+    "scripts\\ui\\UiKit.ts": {
+      "time": 1796122437360.4192,
+      "uuid": "9aeedcb3-20ea-4b69-b196-bb498f058cec"
+    },
+    "scenes.meta": {
+      "time": 1796121891075.9043
+    },
+    "scripts.meta": {
+      "time": 1796121891075.9043
+    },
+    "scripts\\core.meta": {
+      "time": 1796121891076.9246
+    },
+    "scripts\\data.meta": {
+      "time": 1796121891077.9258
+    },
+    "scripts\\game.meta": {
+      "time": 1796121891078.9243
+    },
+    "scripts\\ui.meta": {
+      "time": 1796121891080.923
+    },
+    "scripts\\Main.ts.meta": {
+      "time": 1796121891083.9912
+    },
+    "scripts\\core\\Events.ts.meta": {
+      "time": 1796121891085.4373
+    },
+    "scripts\\core\\Mathx.ts.meta": {
+      "time": 1796121891085.4373
+    },
+    "scripts\\core\\Rng.ts.meta": {
+      "time": 1796121891086.459
+    },
+    "scripts\\core\\Sfx.ts.meta": {
+      "time": 1796121891087.469
+    },
+    "scripts\\data\\Config.ts.meta": {
+      "time": 1796121891090.5415
+    },
+    "scripts\\game\\AI.ts.meta": {
+      "time": 1796121891092.0376
+    },
+    "scripts\\game\\Effects.ts.meta": {
+      "time": 1796121891093.0366
+    },
+    "scripts\\game\\Hook.ts.meta": {
+      "time": 1796121891094.0354
+    },
+    "scripts\\game\\ItemView.ts.meta": {
+      "time": 1796121891095.164
+    },
+    "scripts\\game\\LevelState.ts.meta": {
+      "time": 1796121891097.5732
+    },
+    "scripts\\game\\Models.ts.meta": {
+      "time": 1796121891099.0688
+    },
+    "scripts\\game\\Terrain.ts.meta": {
+      "time": 1796121891100.5757
+    },
+    "scripts\\ui\\AltarScreen.ts.meta": {
+      "time": 1796121891101.5825
+    },
+    "scripts\\ui\\LevelScreen.ts.meta": {
+      "time": 1796121891102.5864
+    },
+    "scripts\\ui\\MatchScreen.ts.meta": {
+      "time": 1796121891104.213
+    },
+    "scripts\\ui\\MinerView.ts.meta": {
+      "time": 1796121891104.213
+    },
+    "scripts\\ui\\Screens.ts.meta": {
+      "time": 1796121891105.2432
+    },
+    "scripts\\ui\\UiKit.ts.meta": {
+      "time": 1796121891106.4136
+    },
+    "scenes\\main.scene": {
+      "time": 1796122265152.7627,
+      "uuid": "da5723b4-1324-4c55-b344-5b60ed5dac6d"
+    },
+    "scenes\\main.scene.meta": {
+      "time": 1796121900066.8318
+    },
+    "scripts\\ui\\SpecialScenery.ts": {
+      "time": 1796356445321.5674,
+      "uuid": "75bc10b1-2ecc-48ea-b9b1-c0b26fd0a768"
+    },
+    "scripts\\ui\\SpecialScenery.ts.meta": {
+      "time": 1796276321900.3745
+    }
+  },
+  "missing": {}
+}
