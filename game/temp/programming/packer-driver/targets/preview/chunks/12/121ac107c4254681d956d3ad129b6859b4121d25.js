@@ -127,7 +127,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
               _this.ctx.sfx.click();
 
-              _this.startMatching();
+              _this.prepareMatching();
             }, '#3A4F7A', '#FFFFFF', '#5A7AC8');
           };
 
@@ -144,6 +144,64 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
             error: Error()
           }), UiKit) : UiKit).label(r, 0, bottom + 40, '本地单机 · 无需网络 · 空格/↓ 出钩 · ↑ 炸药 · 1~4 道具 · Esc 退出对局', 15, '#6A7080');
+
+          if (run.adGoldActive) {
+            (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).label(r, 0, bottom + 108, '💰 下一局黄金数量 ×2 已激活', 18, '#FFD24A');
+          }
+
+          if (run.adAimShotsLeft > 0) {
+            (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).label(r, 0, bottom + 78, "\uD83C\uDFAF \u5F00\u5C40\u865A\u7EBF\u7784\u51C6\u5DF2\u751F\u6548\uFF1A\u524D " + run.adAimShotsLeft + " \u6B21\u51FA\u94A9", 17, '#7AE8FF');
+          }
+
+          if (run.adAimManualNext) {
+            (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).button(r, this.btns, (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).right() - 145, bottom + 76, 250, 48, '📺 开局增益', 19, () => {
+              this.ctx.sfx.click();
+              this.offerAiming(() => this.showSelect());
+            }, '#365B70', '#FFFFFF', '#65BFD0');
+          }
+        }
+
+        prepareMatching() {
+          var run = this.ctx.run;
+
+          if (run.adAimManualNext) {
+            run.adAimManualNext = false;
+            this.startMatching();
+            return;
+          }
+
+          if (run.adAimShotsLeft > 0) {
+            this.startMatching();
+            return;
+          }
+
+          this.offerAiming(() => this.startMatching());
+        }
+
+        offerAiming(after) {
+          this.ctx.ads.showOffer({
+            title: '开局瞄准辅助',
+            reward: '本局前 3 次出钩显示虚线瞄准',
+            detail: '仅提示当前出钩方向，不自动修正角度\n每次实际出钩消耗一次，跳过也可正常游戏',
+            skipText: '跳过，不要奖励',
+            onClose: rewarded => {
+              if (rewarded) {
+                this.ctx.run.adAimShotsLeft = 3;
+                this.ctx.run.adAimManualNext = false;
+                this.ctx.sfx.skill();
+              }
+
+              after();
+            }
+          });
         }
 
         startMatching() {
@@ -178,6 +236,13 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           this.statusLabel = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
             error: Error()
           }), UiKit) : UiKit).label(this.matchRoot, 0, top - 220, '正在寻找实力相近的对手...', 20, '#8A90A0');
+
+          if (run.adAimShotsLeft > 0) {
+            (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).label(this.matchRoot, 0, top - 270, "\uD83C\uDFAF \u865A\u7EBF\u7784\u51C6 \xD7" + run.adAimShotsLeft + " \u5DF2\u6FC0\u6D3B", 18, '#7AE8FF');
+          }
+
           var delays = [1.5, 2.2, 2.9];
 
           var _loop2 = function _loop2(_i) {

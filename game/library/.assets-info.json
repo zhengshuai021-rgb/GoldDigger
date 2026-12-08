@@ -22,11 +22,11 @@
       "uuid": "c1198354-d8b6-4df2-9841-81802fd506eb"
     },
     "scripts\\ui": {
-      "time": 1796276321894.829,
+      "time": 1796703622286.553,
       "uuid": "e92d8487-7849-4370-83cd-a1dff11a4540"
     },
     "scripts\\Main.ts": {
-      "time": 1796356792561.1516,
+      "time": 1796703704439.6228,
       "uuid": "9e3431cc-5424-4d7f-ba3f-7168b2f04da5"
     },
     "scripts\\core\\Events.ts": {
@@ -46,7 +46,7 @@
       "uuid": "1e828990-1634-48b4-bdd0-987bd00cf34c"
     },
     "scripts\\data\\Config.ts": {
-      "time": 1796363707315.454,
+      "time": 1796698749502.5535,
       "uuid": "438cfc16-0cde-4927-86ba-3fdec6db032d"
     },
     "scripts\\game\\AI.ts": {
@@ -58,7 +58,7 @@
       "uuid": "aefade16-18b6-40dc-ab1f-f441628085c2"
     },
     "scripts\\game\\Hook.ts": {
-      "time": 1796363590422.8545,
+      "time": 1796704035324.9204,
       "uuid": "9f5bfc38-3d35-4f68-82d3-9a7ef3b611ea"
     },
     "scripts\\game\\ItemView.ts": {
@@ -66,11 +66,11 @@
       "uuid": "9ee21999-ad5d-419b-a045-596e9e229b93"
     },
     "scripts\\game\\LevelState.ts": {
-      "time": 1796354203774.6108,
+      "time": 1796704361381.5532,
       "uuid": "469e5323-68bb-4bc0-a0b6-98dcfca2da14"
     },
     "scripts\\game\\Models.ts": {
-      "time": 1796371410012.8413,
+      "time": 1796704023137.0916,
       "uuid": "6762cdba-bfb9-4655-8038-849c89e6627b"
     },
     "scripts\\game\\Terrain.ts": {
@@ -78,23 +78,23 @@
       "uuid": "7920e527-82d8-49aa-94ec-77cead986ae8"
     },
     "scripts\\ui\\AltarScreen.ts": {
-      "time": 1796372421105.9304,
+      "time": 1796704536107.695,
       "uuid": "b67cfb05-1479-4972-a054-ba8c1a56fc65"
     },
     "scripts\\ui\\LevelScreen.ts": {
-      "time": 1796372421093.3818,
+      "time": 1796704390664.327,
       "uuid": "272e2220-f30f-47bd-b837-69186efffa8e"
     },
     "scripts\\ui\\MatchScreen.ts": {
-      "time": 1796297816910.3826,
+      "time": 1796704641468.905,
       "uuid": "ee99b600-116e-411c-a58e-77af56a1559e"
     },
     "scripts\\ui\\MinerView.ts": {
-      "time": 1796372435155.9248,
+      "time": 1796698947429.0564,
       "uuid": "2fb4a42e-a643-4195-9ea4-53888064f2a3"
     },
     "scripts\\ui\\Screens.ts": {
-      "time": 1796121829722.4136,
+      "time": 1796703658772.0044,
       "uuid": "efd94e98-a9dc-4d6c-86a6-1bd460bbc4fc"
     },
     "scripts\\ui\\UiKit.ts": {
@@ -189,6 +189,13 @@
     },
     "scripts\\ui\\SpecialScenery.ts.meta": {
       "time": 1796276321900.3745
+    },
+    "scripts\\ui\\AdService.ts": {
+      "time": 1796705622607.4702,
+      "uuid": "b8f47f0e-2f4a-4c56-9e65-9d1b0c8f7a31"
+    },
+    "scripts\\ui\\AdService.ts.meta": {
+      "time": 1796703622286.89
     }
   },
   "missing": {}

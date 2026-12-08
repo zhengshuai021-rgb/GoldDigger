@@ -1,9 +1,10 @@
 import { Graphics, Label, Node } from 'cc';
 import { KeyCode } from 'cc';
-import { SKILLS, SPECIAL, TERRAIN_NAMES, VS } from '../data/Config';
+import { SKILLS, SPECIAL, TERRAIN_NAMES, VS, HOOK } from '../data/Config';
 import { UiKit } from './UiKit';
 import { Ctx, ScreenBase } from './Screens';
 import { LevelState } from '../game/LevelState';
+import { tipPosOf } from '../game/Hook';
 import { buildMinerView, drawCaveBackground, drawHookChain, drawMinerStatus, hookHeadKindOf, MinerViewParts } from './MinerView';
 
 /** 对局屏幕：HUD + 矿工渲染 + 过关结算 / 通关总分排行 */
@@ -11,8 +12,10 @@ export class LevelScreen extends ScreenBase {
     lv: LevelState;
     private hudRoot: Node;
     private chainsG: Graphics;
+    private aimG: Graphics;
     private timerLabel: Label;
     private skillLabel: Label;
+    private adBuffLabel: Label | null = null;
     private propLabels: Label[] = [];
     private muteLabel: Label | null = null;
     private minerViews: MinerViewParts[] = [];
@@ -48,6 +51,7 @@ export class LevelScreen extends ScreenBase {
         }
         // 钩链层
         this.chainsG = UiKit.graphics(this.root, 0, 0);
+        this.aimG = UiKit.graphics(this.root, 0, 0);
         // 墨汁遮挡层（最上层，深海负增益触发时显示）
         this.inkG = UiKit.graphics(this.root, 0, 0);
         // HUD
@@ -71,6 +75,8 @@ export class LevelScreen extends ScreenBase {
         }, '#2E3346', '#FFFFFF', '#3E4A66');
         // 技能栏
         this.skillLabel = UiKit.label(this.hudRoot, left + 150, bottom + 20, '技能: (暂无，过关后到祭坛勾选)', 16, '#B0B8C8');
+        this.adBuffLabel = UiKit.label(this.hudRoot, left + 150, bottom + 50, '', 15, '#7AE8FF');
+        this.adBuffLabel.node.active = false;
         // 道具栏
         const propDefs: { cb: () => boolean }[] = [
             { cb: () => this.lv.useDynamite() },
@@ -187,6 +193,7 @@ export class LevelScreen extends ScreenBase {
             const clawN = kind === 'claw' ? this.lv.skillCount(m, 'claw') : 0;
             drawHookChain(this.chainsG, h, m.color, kind, clawN, this.lv.clawRadiusOf(m), this.lv.magmaWormT > 0);
         }
+        this.updateAdHud();
         // 墨汁遮挡（深海负增益）
         if (this.inkG) {
             this.inkG.clear();
@@ -214,6 +221,38 @@ export class LevelScreen extends ScreenBase {
             this.skillLabel.string = skStr;
         }
         this.refreshProps(false);
+    }
+
+    private updateAdHud(): void {
+        const g = this.aimG;
+        g.clear();
+        const run = this.ctx.run;
+        const h = this.lv.playerHook;
+        if (run.adAimShotsLeft > 0 && h.state === 'swing') {
+            const start = tipPosOf(h);
+            const dx = Math.sin(h.theta), dy = -Math.cos(h.theta);
+            let length = HOOK.maxLen;
+            if (dx > 1e-6) length = Math.min(length, (this.lv.right - 8 - start.x) / dx);
+            else if (dx < -1e-6) length = Math.min(length, (this.lv.left + 8 - start.x) / dx);
+            if (dy < -1e-6) length = Math.min(length, (this.lv.bottom + 16 - start.y) / dy);
+            length = Math.max(0, length);
+            for (let s = 12; s < length; s += 30) {
+                const e = Math.min(s + 16, length);
+                g.moveTo(start.x + dx * s, start.y + dy * s);
+                g.lineTo(start.x + dx * e, start.y + dy * e);
+            }
+            g.lineWidth = 3;
+            g.strokeColor = UiKit.color('#7AE8FF', 210);
+            g.stroke();
+        }
+        const parts: string[] = [];
+        if (run.adAimShotsLeft > 0) parts.push(`🎯 虚线瞄准 x${run.adAimShotsLeft}`);
+        if (this.lv.preciseShotsLeft > 0) parts.push(`🎯 精准出钩 x${this.lv.preciseShotsLeft}（点击目标）`);
+        if (run.adGoldActive) parts.push('💰 黄金数量 ×2');
+        if (this.adBuffLabel) {
+            this.adBuffLabel.node.active = parts.length > 0;
+            this.adBuffLabel.string = parts.join(' · ');
+        }
     }
 
     private refreshProps(force: boolean): void {
@@ -266,7 +305,17 @@ export class LevelScreen extends ScreenBase {
             }
             UiKit.button(panel, this.btns, -110, -130, 200, 52, '🔄 再来一局', 22, () => {
                 this.ctx.sfx.click();
-                this.ctx.goto('match');
+                this.ctx.run.adAimManualNext = true;
+                this.ctx.ads.showOffer({
+                    title: '下一局黄金翻倍',
+                    reward: '下一局所有关卡的黄金数量 ×2',
+                    detail: '仅增加小、中、大黄金的数量，不改变黄金价值\n包含该局的无尽关卡，跳过也可正常重开',
+                    skipText: '跳过，正常重开',
+                    onClose: (rewarded) => {
+                        this.ctx.run.adGoldNext = rewarded;
+                        this.ctx.goto('match');
+                    },
+                });
             }, '#3AA060', '#FFFFFF', '#5AC88A');
             UiKit.button(panel, this.btns, 110, -130, 200, 52, '🎮 无尽继续', 22, () => {
                 this.ctx.sfx.click();
@@ -290,7 +339,7 @@ export class LevelScreen extends ScreenBase {
     }
 
     /** 出钩或挣脱（木乃伊缠住时点击=挣扎缩短时间） */
-    private fireOrStruggle(): void {
+    private fireOrStruggle(target?: { x: number, y: number }): void {
         const pm = this.lv.playerMiner;
         if (pm.mummyT !== undefined && pm.mummyT > 0) {
             const now = Date.now();
@@ -299,13 +348,30 @@ export class LevelScreen extends ScreenBase {
             this.lv.struggle();
             return;
         }
-        this.lv.firePlayer();
+        this.lv.firePlayer(target);
+    }
+
+    private openParachuteOffer(): void {
+        this.ctx.sfx.click();
+        this.ctx.ads.showOffer({
+            title: '降落伞精准礼包',
+            reward: '本关获得 3 次精准出钩',
+            detail: '点击地下目标位置，强制修正本次出钩初始方向\n不锁定物品，后续地形与对抗规则仍然生效',
+            skipText: '放弃礼包',
+            onClose: (rewarded) => this.lv.claimParachute(rewarded),
+        });
     }
 
     touchStart(x: number, y: number): boolean {
         if (super.touchStart(x, y)) return true;
         if (this.ended) return true;
-        this.fireOrStruggle();
+        if (this.lv.hitParachute(x, y)) {
+            this.openParachuteOffer();
+            return true;
+        }
+        const pm = this.lv.playerMiner;
+        if (this.lv.preciseShotsLeft > 0 && (pm.mummyT || 0) <= 0 && y >= 190) return true;
+        this.fireOrStruggle(this.lv.preciseShotsLeft > 0 ? { x, y } : undefined);
         return true;
     }
 

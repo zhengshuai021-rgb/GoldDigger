@@ -63,8 +63,8 @@
     "transmuteTimes": 3,
     "transmuteMul": 2.5,
     "wormTime": 10,
-    "wormSwayDeg": 15,
-    "wormSwayStep": 0.3,
+    "wormAmplitude": 32,
+    "wormWavelength": 170,
     "propRespawnMin": 15,
     "propRespawnMax": 20
 }

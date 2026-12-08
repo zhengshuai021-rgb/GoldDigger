@@ -403,9 +403,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
         // 点石成钻价值倍率
         wormTime: 10,
         // 岩浆虫全场蜿蜒秒
-        wormSwayDeg: 15,
-        // 蜿蜒每 0.3s 随机偏转上限（度）
-        wormSwayStep: 0.3,
+        wormAmplitude: 32,
+        // 固定规则波浪的横向振幅（像素）
+        wormWavelength: 170,
+        // 固定规则波浪的波长（像素）
         propRespawnMin: 15,
         // 常驻道具被勾走后刷新间隔下限
         propRespawnMax: 20
@@ -467,7 +468,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
           r: 16,
           weight: 0.6,
           aiValue: 0,
-          desc: '3 次：自动寻最近金矿/钻石，蜿蜒飞行'
+          desc: '3 次：优先自动寻找金矿（含未露出），无金矿则寻找有价值物体，沿贝塞尔平滑路径抓取'
         },
         mummy: {
           id: 'mummy',
@@ -500,7 +501,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
           r: 18,
           weight: 0.6,
           aiValue: 280,
-          desc: '10 秒内全员钩子随机蜿蜒'
+          desc: '10 秒内全员钩子沿发射时固定的规则波浪路径前进'
         }
       });
       /** ============ Roguelike 技能（玩家池，祭坛勾选） ============ */

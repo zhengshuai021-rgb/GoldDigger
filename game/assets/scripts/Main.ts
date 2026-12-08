@@ -6,6 +6,7 @@ import { MatchScreen } from './ui/MatchScreen';
 import { LevelScreen } from './ui/LevelScreen';
 import { AltarScreen } from './ui/AltarScreen';
 import { UiKit } from './ui/UiKit';
+import { AdService } from './ui/AdService';
 
 const { ccclass } = _decorator;
 
@@ -20,9 +21,11 @@ export class Main extends Component {
     private screen: Screen | null = null;
     private screenName: ScreenName | null = null;
     private activeLevel: LevelScreen | null = null;
+    private ads: AdService;
 
     start(): void {
         view.setDesignResolutionSize(1280, 720, ResolutionPolicy.FIXED_HEIGHT);
+        this.ads = new AdService(this.node);
         input.on(Input.EventType.TOUCH_START, this.onTouchStart, this);
         input.on(Input.EventType.TOUCH_END, this.onTouchEnd, this);
         input.on(Input.EventType.KEY_DOWN, this.onKey, this);
@@ -40,6 +43,7 @@ export class Main extends Component {
         (window as any).__gd = {
             main: this,
             run: this.run,
+            ads: this.ads,
             goto: (n: ScreenName) => this.goto(n),
             fire: () => (this.activeLevel && !this.activeLevel.lv.over ? this.activeLevel.lv.firePlayer() : false),
             info: () => ({
@@ -69,6 +73,7 @@ export class Main extends Component {
             sceneRoot: this.node,
             run: this.run,
             sfx: this.sfx,
+            ads: this.ads,
             goto: (n: ScreenName) => this.goto(n),
         };
     }
@@ -90,7 +95,12 @@ export class Main extends Component {
     }
 
     update(dt: number): void {
-        if (this.screen) this.screen.update(Math.min(dt, 1 / 30));
+        const step = Math.min(dt, 1 / 30);
+        if (this.ads.isOpen) {
+            this.ads.update(step);
+            return;
+        }
+        if (this.screen) this.screen.update(step);
     }
 
     private toWorld(e: EventTouch): { x: number, y: number } {
@@ -100,15 +110,21 @@ export class Main extends Component {
 
     private onTouchStart(e: EventTouch): void {
         const p = this.toWorld(e);
+        if (this.ads.isOpen) {
+            this.ads.touchStart(p.x, p.y);
+            return;
+        }
         if (this.screen) this.screen.touchStart(p.x, p.y);
     }
 
     private onTouchEnd(e: EventTouch): void {
+        if (this.ads.isOpen) return;
         const p = this.toWorld(e);
         if (this.screen) this.screen.touchEnd(p.x, p.y);
     }
 
     private onKey(e: EventKeyboard): void {
+        if (this.ads.isOpen) return;
         if (this.screen) this.screen.key(e.keyCode);
     }
 }

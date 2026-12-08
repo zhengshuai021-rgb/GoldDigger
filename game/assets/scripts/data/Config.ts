@@ -149,8 +149,8 @@ export const SPECIAL = {
     transmuteTimes: 3,       // 钻石之手次数
     transmuteMul: 2.5,       // 点石成钻价值倍率
     wormTime: 10,            // 岩浆虫全场蜿蜒秒
-    wormSwayDeg: 15,         // 蜿蜒每 0.3s 随机偏转上限（度）
-    wormSwayStep: 0.3,
+    wormAmplitude: 32,       // 固定规则波浪的横向振幅（像素）
+    wormWavelength: 170,     // 固定规则波浪的波长（像素）
     propRespawnMin: 15,      // 常驻道具被勾走后刷新间隔下限
     propRespawnMax: 20,
 };
@@ -176,10 +176,10 @@ export const SPECIAL_PROPS: { [k in SpecialPropId]: SpecialPropDef } = {
     ufo: { id: 'ufo', terrain: 'space', positive: false, name: '外星飞碟', emoji: '🛸', r: 24, weight: 0.5, aiValue: 260, desc: '唤醒后用光锥打包一片金矿飞离' },
     harpoon: { id: 'harpoon', terrain: 'deepsea', positive: true, name: '鱼叉枪', emoji: '🔱', r: 18, weight: 0.8, aiValue: 0, desc: '3 次：命中折射自动抓附近另一物' },
     octopus: { id: 'octopus', terrain: 'deepsea', positive: false, name: '章鱼', emoji: '🐙', r: 22, weight: 1.0, aiValue: 240, desc: '喷墨遮挡屏幕中央 5 秒' },
-    scarab: { id: 'scarab', terrain: 'desert', positive: true, name: '金甲虫', emoji: '🐞', r: 16, weight: 0.6, aiValue: 0, desc: '3 次：自动寻最近金矿/钻石，蜿蜒飞行' },
+    scarab: { id: 'scarab', terrain: 'desert', positive: true, name: '金甲虫', emoji: '🐞', r: 16, weight: 0.6, aiValue: 0, desc: '3 次：优先自动寻找金矿（含未露出），无金矿则寻找有价值物体，沿贝塞尔平滑路径抓取' },
     mummy: { id: 'mummy', terrain: 'desert', positive: false, name: '木乃伊僵尸', emoji: '🧟', r: 30, weight: 2.0, aiValue: 300, desc: '全员被绷带缠住 5 秒，连点可挣脱' },
     transmute: { id: 'transmute', terrain: 'lava', positive: true, name: '钻石之手', emoji: '💎', r: 18, weight: 0.5, aiValue: 0, desc: '3 次：抓到的任意物品变成钻石' },
-    worm: { id: 'worm', terrain: 'lava', positive: false, name: '岩浆虫', emoji: '🐛', r: 18, weight: 0.6, aiValue: 280, desc: '10 秒内全员钩子随机蜿蜒' },
+    worm: { id: 'worm', terrain: 'lava', positive: false, name: '岩浆虫', emoji: '🐛', r: 18, weight: 0.6, aiValue: 280, desc: '10 秒内全员钩子沿发射时固定的规则波浪路径前进' },
 };
 
 /** ============ Roguelike 技能（玩家池，祭坛勾选） ============ */

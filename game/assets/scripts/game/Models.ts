@@ -53,6 +53,8 @@ export interface ItemEntity {
 }
 
 export type HookState = 'swing' | 'extend' | 'pull' | 'empty';
+export type HookPathKind = 'scarab' | 'worm' | null;
+export interface HookPathPoint { x: number; y: number }
 
 export interface Miner {
     slot: number;
@@ -111,12 +113,13 @@ export interface Hook {
     /** 本次出钩使用的特殊钩头（次数在出钩/成功抓取时消耗） */
     harpoonActive: boolean;
     scarabActive: boolean;
-    /** 金甲虫当前寻的目标与累计行程，供视图绘制蜿蜒钩链 */
+    /** 金甲虫当前寻的目标；pathPoints 为移动、碰撞和绘制共用的真实路径 */
     homingTarget: ItemEntity | null;
-    homingDist: number;
+    pathPoints: HookPathPoint[];
+    pathKind: HookPathKind;
     /** 传送带矿道日志用 */
     tag: string;
-    fire(w: World, theta: number): void;
+    fire(w: World, theta: number, forceDirection?: boolean): void;
     emptyRetract(): void;
 }
 
@@ -135,8 +138,14 @@ export class RunState {
     levelsCleared = 0;
     /** 每关结束时的 4 人分数快照（结算/通关回顾用） */
     levelHistory: number[][] = [];
+    adAimShotsLeft = 0;
+    adGoldNext = false;
+    adGoldActive = false;
+    adAimManualNext = false;
 
     reset(): void {
+        const goldNext = this.adGoldNext;
+        const manualAimNext = this.adAimManualNext;
         this.levelIndex = 0;
         this.aiNames = AI_NAMES.slice(0, 3);
         this.aiSkills = [[], [], []];
@@ -145,6 +154,10 @@ export class RunState {
         this.totalScores = [0, 0, 0, 0];
         this.levelsCleared = 0;
         this.levelHistory = [];
+        this.adAimShotsLeft = 0;
+        this.adGoldNext = false;
+        this.adGoldActive = goldNext;
+        this.adAimManualNext = manualAimNext;
     }
 }
 
@@ -185,7 +198,7 @@ export interface World {
     events: EventBus;
     /** 深海负增益：章鱼墨汁剩余秒（>0 时屏幕中央遮挡） */
     inkT: number;
-    /** 岩浆负增益：岩浆虫全场蜿蜒剩余秒（>0 时出钩方向随机偏转） */
+    /** 岩浆负增益：岩浆虫全场蜿蜒剩余秒（>0 时新出钩沿固定规则波浪路径前进） */
     magmaWormT: number;
     /** 沙漠：当前沙面 y（物品 y > 沙面则被遮蔽不可勾） */
     sandLineY: number;

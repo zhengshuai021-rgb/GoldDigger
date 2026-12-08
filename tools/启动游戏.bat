@@ -10,10 +10,17 @@ if errorlevel 1 (
   exit /b 1
 )
 
-rem If port 8144 is already serving, just open the browser
-netstat -ano | findstr ":8143" | findstr "LISTENING" >nul 2>nul
+rem If a valid game server is already running, just open the browser
+netstat -ano | findstr ":8144" | findstr "LISTENING" >nul 2>nul
 if not errorlevel 1 (
-  echo Server already running, opening browser...
+  python -c "import urllib.request; r=urllib.request.urlopen('http://127.0.0.1:8144/index.html',timeout=2); assert b'GameCanvas' in r.read()" >nul 2>nul
+  if errorlevel 1 (
+    echo [ERROR] Port 8144 is occupied by a different server.
+    echo Run the stop script to stop the old server, then start the game again.
+    pause
+    exit /b 1
+  )
+  echo Game server already running, opening browser...
   start "" "http://127.0.0.1:8144/index.html"
   >nul ping -n 3 127.0.0.1
   exit /b 0
@@ -22,6 +29,12 @@ if not errorlevel 1 (
 echo Starting local server on port 8144 ...
 start "goldDigger-Server" /min python "%~dp0serve_game.py"
 >nul ping -n 2 127.0.0.1
+python -c "import urllib.request; r=urllib.request.urlopen('http://127.0.0.1:8144/index.html',timeout=3); assert b'GameCanvas' in r.read()" >nul 2>nul
+if errorlevel 1 (
+  echo [ERROR] Game server did not start correctly.
+  pause
+  exit /b 1
+)
 start "" "http://127.0.0.1:8144/index.html"
 echo Opened http://127.0.0.1:8144 in your browser.
 echo.

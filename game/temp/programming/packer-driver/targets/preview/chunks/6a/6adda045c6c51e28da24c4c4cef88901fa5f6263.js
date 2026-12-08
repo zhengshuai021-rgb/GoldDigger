@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, Graphics, KeyCode, SKILLS, SPECIAL, TERRAIN_NAMES, UiKit, ScreenBase, LevelState, buildMinerView, drawCaveBackground, drawHookChain, drawMinerStatus, hookHeadKindOf, LevelScreen, _crd;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, Graphics, KeyCode, SKILLS, SPECIAL, TERRAIN_NAMES, HOOK, UiKit, ScreenBase, LevelState, tipPosOf, buildMinerView, drawCaveBackground, drawHookChain, drawMinerStatus, hookHeadKindOf, LevelScreen, _crd;
 
   function _reportPossibleCrUseOfSKILLS(extras) {
     _reporterNs.report("SKILLS", "../data/Config", _context.meta, extras);
@@ -13,6 +13,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
   function _reportPossibleCrUseOfTERRAIN_NAMES(extras) {
     _reporterNs.report("TERRAIN_NAMES", "../data/Config", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfHOOK(extras) {
+    _reporterNs.report("HOOK", "../data/Config", _context.meta, extras);
   }
 
   function _reportPossibleCrUseOfUiKit(extras) {
@@ -29,6 +33,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
   function _reportPossibleCrUseOfLevelState(extras) {
     _reporterNs.report("LevelState", "../game/LevelState", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOftipPosOf(extras) {
+    _reporterNs.report("tipPosOf", "../game/Hook", _context.meta, extras);
   }
 
   function _reportPossibleCrUseOfbuildMinerView(extras) {
@@ -70,6 +78,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       SKILLS = _unresolved_2.SKILLS;
       SPECIAL = _unresolved_2.SPECIAL;
       TERRAIN_NAMES = _unresolved_2.TERRAIN_NAMES;
+      HOOK = _unresolved_2.HOOK;
     }, function (_unresolved_3) {
       UiKit = _unresolved_3.UiKit;
     }, function (_unresolved_4) {
@@ -77,11 +86,13 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     }, function (_unresolved_5) {
       LevelState = _unresolved_5.LevelState;
     }, function (_unresolved_6) {
-      buildMinerView = _unresolved_6.buildMinerView;
-      drawCaveBackground = _unresolved_6.drawCaveBackground;
-      drawHookChain = _unresolved_6.drawHookChain;
-      drawMinerStatus = _unresolved_6.drawMinerStatus;
-      hookHeadKindOf = _unresolved_6.hookHeadKindOf;
+      tipPosOf = _unresolved_6.tipPosOf;
+    }, function (_unresolved_7) {
+      buildMinerView = _unresolved_7.buildMinerView;
+      drawCaveBackground = _unresolved_7.drawCaveBackground;
+      drawHookChain = _unresolved_7.drawHookChain;
+      drawMinerStatus = _unresolved_7.drawMinerStatus;
+      hookHeadKindOf = _unresolved_7.hookHeadKindOf;
     }],
     execute: function () {
       _crd = true;
@@ -101,8 +112,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           this.lv = void 0;
           this.hudRoot = void 0;
           this.chainsG = void 0;
+          this.aimG = void 0;
           this.timerLabel = void 0;
           this.skillLabel = void 0;
+          this.adBuffLabel = null;
           this.propLabels = [];
           this.muteLabel = null;
           this.minerViews = [];
@@ -158,6 +171,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
           this.chainsG = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
             error: Error()
+          }), UiKit) : UiKit).graphics(this.root, 0, 0);
+          this.aimG = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+            error: Error()
           }), UiKit) : UiKit).graphics(this.root, 0, 0); // 墨汁遮挡层（最上层，深海负增益触发时显示）
 
           this.inkG = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
@@ -201,7 +217,11 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
           this.skillLabel = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
             error: Error()
-          }), UiKit) : UiKit).label(this.hudRoot, left + 150, bottom + 20, '技能: (暂无，过关后到祭坛勾选)', 16, '#B0B8C8'); // 道具栏
+          }), UiKit) : UiKit).label(this.hudRoot, left + 150, bottom + 20, '技能: (暂无，过关后到祭坛勾选)', 16, '#B0B8C8');
+          this.adBuffLabel = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+            error: Error()
+          }), UiKit) : UiKit).label(this.hudRoot, left + 150, bottom + 50, '', 15, '#7AE8FF');
+          this.adBuffLabel.node.active = false; // 道具栏
 
           var propDefs = [{
             cb: () => this.lv.useDynamite()
@@ -368,8 +388,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
             (_crd && drawHookChain === void 0 ? (_reportPossibleCrUseOfdrawHookChain({
               error: Error()
             }), drawHookChain) : drawHookChain)(this.chainsG, h, _m.color, kind, clawN, this.lv.clawRadiusOf(_m), this.lv.magmaWormT > 0);
-          } // 墨汁遮挡（深海负增益）
+          }
 
+          this.updateAdHud(); // 墨汁遮挡（深海负增益）
 
           if (this.inkG) {
             this.inkG.clear();
@@ -410,6 +431,49 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }
 
           this.refreshProps(false);
+        }
+
+        updateAdHud() {
+          var g = this.aimG;
+          g.clear();
+          var run = this.ctx.run;
+          var h = this.lv.playerHook;
+
+          if (run.adAimShotsLeft > 0 && h.state === 'swing') {
+            var start = (_crd && tipPosOf === void 0 ? (_reportPossibleCrUseOftipPosOf({
+              error: Error()
+            }), tipPosOf) : tipPosOf)(h);
+            var dx = Math.sin(h.theta),
+                dy = -Math.cos(h.theta);
+            var length = (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
+              error: Error()
+            }), HOOK) : HOOK).maxLen;
+            if (dx > 1e-6) length = Math.min(length, (this.lv.right - 8 - start.x) / dx);else if (dx < -1e-6) length = Math.min(length, (this.lv.left + 8 - start.x) / dx);
+            if (dy < -1e-6) length = Math.min(length, (this.lv.bottom + 16 - start.y) / dy);
+            length = Math.max(0, length);
+
+            for (var s = 12; s < length; s += 30) {
+              var e = Math.min(s + 16, length);
+              g.moveTo(start.x + dx * s, start.y + dy * s);
+              g.lineTo(start.x + dx * e, start.y + dy * e);
+            }
+
+            g.lineWidth = 3;
+            g.strokeColor = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).color('#7AE8FF', 210);
+            g.stroke();
+          }
+
+          var parts = [];
+          if (run.adAimShotsLeft > 0) parts.push("\uD83C\uDFAF \u865A\u7EBF\u7784\u51C6 x" + run.adAimShotsLeft);
+          if (this.lv.preciseShotsLeft > 0) parts.push("\uD83C\uDFAF \u7CBE\u51C6\u51FA\u94A9 x" + this.lv.preciseShotsLeft + "\uFF08\u70B9\u51FB\u76EE\u6807\uFF09");
+          if (run.adGoldActive) parts.push('💰 黄金数量 ×2');
+
+          if (this.adBuffLabel) {
+            this.adBuffLabel.node.active = parts.length > 0;
+            this.adBuffLabel.string = parts.join(' · ');
+          }
         }
 
         refreshProps(force) {
@@ -480,7 +544,17 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
               error: Error()
             }), UiKit) : UiKit).button(_panel, this.btns, -110, -130, 200, 52, '🔄 再来一局', 22, () => {
               this.ctx.sfx.click();
-              this.ctx.goto('match');
+              this.ctx.run.adAimManualNext = true;
+              this.ctx.ads.showOffer({
+                title: '下一局黄金翻倍',
+                reward: '下一局所有关卡的黄金数量 ×2',
+                detail: '仅增加小、中、大黄金的数量，不改变黄金价值\n包含该局的无尽关卡，跳过也可正常重开',
+                skipText: '跳过，正常重开',
+                onClose: rewarded => {
+                  this.ctx.run.adGoldNext = rewarded;
+                  this.ctx.goto('match');
+                }
+              });
             }, '#3AA060', '#FFFFFF', '#5AC88A');
             (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
               error: Error()
@@ -518,7 +592,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         /** 出钩或挣脱（木乃伊缠住时点击=挣扎缩短时间） */
 
 
-        fireOrStruggle() {
+        fireOrStruggle(target) {
           var pm = this.lv.playerMiner;
 
           if (pm.mummyT !== undefined && pm.mummyT > 0) {
@@ -530,13 +604,35 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
             return;
           }
 
-          this.lv.firePlayer();
+          this.lv.firePlayer(target);
+        }
+
+        openParachuteOffer() {
+          this.ctx.sfx.click();
+          this.ctx.ads.showOffer({
+            title: '降落伞精准礼包',
+            reward: '本关获得 3 次精准出钩',
+            detail: '点击地下目标位置，强制修正本次出钩初始方向\n不锁定物品，后续地形与对抗规则仍然生效',
+            skipText: '放弃礼包',
+            onClose: rewarded => this.lv.claimParachute(rewarded)
+          });
         }
 
         touchStart(x, y) {
           if (super.touchStart(x, y)) return true;
           if (this.ended) return true;
-          this.fireOrStruggle();
+
+          if (this.lv.hitParachute(x, y)) {
+            this.openParachuteOffer();
+            return true;
+          }
+
+          var pm = this.lv.playerMiner;
+          if (this.lv.preciseShotsLeft > 0 && (pm.mummyT || 0) <= 0 && y >= 190) return true;
+          this.fireOrStruggle(this.lv.preciseShotsLeft > 0 ? {
+            x,
+            y
+          } : undefined);
           return true;
         }
 

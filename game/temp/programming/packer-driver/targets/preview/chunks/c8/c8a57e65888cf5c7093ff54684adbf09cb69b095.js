@@ -15,6 +15,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
     _reporterNs.report("ButtonList", "./UiKit", _context.meta, extras);
   }
 
+  function _reportPossibleCrUseOfAdService(extras) {
+    _reporterNs.report("AdService", "./AdService", _context.meta, extras);
+  }
+
   _export("ScreenBase", void 0);
 
   return {

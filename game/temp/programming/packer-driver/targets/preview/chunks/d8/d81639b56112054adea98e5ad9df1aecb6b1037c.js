@@ -146,6 +146,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           this.hookDiry = -1;
           this.grabbed = null;
           this.swingT = 0;
+          this.remedyOffered = false;
+          this.remedyResolved = false;
+          this.remedyPanel = null;
           this.rng = new (_crd && Rng === void 0 ? (_reportPossibleCrUseOfRng({
             error: Error()
           }), Rng) : Rng)(Date.now() & 0xffff ^ 0xa17a);
@@ -431,6 +434,11 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           if (this.timeoutHandled) {
             if (!this.playerDone && this.hookState !== 'swing') return;
             if (this.aiGrabs.some(g => g.phase < 2)) return;
+
+            if (!this.playerDone) {
+              if (!this.remedyOffered) this.offerRemedy();
+              if (!this.remedyResolved) return;
+            }
           } else if (this.chosenSlots.size < 4) return;
 
           this.transitioning = true;
@@ -444,6 +452,93 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           if (this.timeoutHandled || this.transitioning) return;
           this.timeoutHandled = true;
           this.checkAllChosen();
+        }
+
+        offerRemedy() {
+          this.remedyOffered = true;
+          this.ctx.ads.showOffer({
+            title: '技能祭坛补救',
+            reward: '获得一次额外技能选择机会',
+            detail: '广告完成后由你从 3 个候选技能中主动选择 1 个\n不自动随机补发，跳过则本关保持无技能',
+            skipText: '放弃补选',
+            onClose: rewarded => {
+              if (rewarded) this.showRemedyChoices();else {
+                this.remedyResolved = true;
+                this.checkAllChosen();
+              }
+            }
+          });
+        }
+
+        showRemedyChoices() {
+          var _this2 = this;
+
+          var pool = (_crd && SKILLS === void 0 ? (_reportPossibleCrUseOfSKILLS({
+            error: Error()
+          }), SKILLS) : SKILLS).filter(s => s.stackable || this.ctx.run.playerSkills.indexOf(s.id) < 0);
+
+          if (pool.length === 0) {
+            this.remedyResolved = true;
+            this.checkAllChosen();
+            return;
+          }
+
+          var choices = [];
+
+          while (choices.length < 3 && pool.length > 0) {
+            var index = this.rng.int(0, pool.length - 1);
+            choices.push(pool.splice(index, 1)[0]);
+          }
+
+          this.btns.clear();
+          this.remedyPanel = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+            error: Error()
+          }), UiKit) : UiKit).panel(this.root, 0, 0, 820, 400, '#211A32', '#C88CFF', 252);
+          (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+            error: Error()
+          }), UiKit) : UiKit).label(this.remedyPanel, 0, 156, '✨ 广告奖励：技能补选', 30, '#E2B8FF');
+          (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+            error: Error()
+          }), UiKit) : UiKit).label(this.remedyPanel, 0, 112, '主动选择 1 个技能 · 从下一关生效', 18, '#C8CCD8');
+
+          var _loop3 = function _loop3() {
+            var skill = choices[i];
+            var x = -260 + i * 260;
+            (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).label(_this2.remedyPanel, x, 66, skill.emoji + " " + skill.name, 21, TIER_COLORS[skill.tier]);
+            var desc = skill.desc.length > 18 ? skill.desc.substring(0, 17) + '…' : skill.desc;
+            (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).label(_this2.remedyPanel, x, 30, desc, 14, '#AFA8C0');
+            (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).button(_this2.remedyPanel, _this2.btns, x, -40, 220, 52, "\u9009\u62E9 " + skill.name, 18, () => {
+              _this2.closeRemedyChoices();
+
+              _this2.remedyResolved = true;
+
+              _this2.grant(skill);
+            }, '#544078', '#FFFFFF', '#A67AD0');
+          };
+
+          for (var i = 0; i < choices.length; i++) {
+            _loop3();
+          }
+
+          (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+            error: Error()
+          }), UiKit) : UiKit).button(this.remedyPanel, this.btns, 0, -150, 220, 42, '明确放弃技能', 17, () => {
+            this.closeRemedyChoices();
+            this.remedyResolved = true;
+            this.checkAllChosen();
+          }, '#383143', '#C8CCD8', '#61566F');
+        }
+
+        closeRemedyChoices() {
+          this.btns.clear();
+          if (this.remedyPanel && this.remedyPanel.isValid) this.remedyPanel.destroy();
+          this.remedyPanel = null;
         }
 
         countSkill(skills, id) {

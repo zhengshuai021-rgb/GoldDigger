@@ -1,17 +1,30 @@
 System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, HOOK, SPECIAL, clamp, dist, segPointDistSq, segSegIntersect, DEG, redrawItem, HookLogic, _crd;
+  var _reporterNs, _cclegacy, HOOK, SPECIAL, clamp, dist, segPointDistSq, segSegIntersect, redrawItem, HookLogic, _crd;
 
-  /** 钩头当前位置（理想直线位置 + 磁力偏移） */
+  /** 钩头当前位置（直线或特殊道具路径 + 磁力偏移） */
+
+  /** 相邻路径点之间使用三次贝塞尔曲线，控制点由前后路径点共同确定，保证连接处切线连续。 */
+
+  /** A* 绕开非目标物体，再用视线简化折线路径；无路时保留直线作为兜底。 */
   function tipPosOf(h) {
     const m = h.miner;
-    const len = h.state === 'swing' ? (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
-      error: Error()
-    }), HOOK) : HOOK).armLen : h.len;
     const hh = h;
     const ox = hh.magnetOffX || 0;
     const oy = hh.magnetOffY || 0;
+
+    if (h.state !== 'swing' && hh.pathPoints && hh.pathPoints.length > 1) {
+      const p = pointOnPath(hh.pathPoints, h.len);
+      return {
+        x: p.x + ox,
+        y: p.y + oy
+      };
+    }
+
+    const len = h.state === 'swing' ? (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
+      error: Error()
+    }), HOOK) : HOOK).armLen : h.len;
     return {
       x: m.pivotX + Math.sin(h.theta) * len + ox,
       y: m.pivotY - Math.cos(h.theta) * len + oy
@@ -23,6 +36,247 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       dx: Math.sin(theta),
       dy: -Math.cos(theta)
     };
+  }
+
+  function pointOnPath(points, length) {
+    if (points.length === 0) return {
+      x: 0,
+      y: 0
+    };
+    if (length <= 0) return points[0];
+    let remaining = length;
+
+    for (let i = 1; i < points.length; i++) {
+      const a = points[i - 1],
+            b = points[i];
+      const seg = (_crd && dist === void 0 ? (_reportPossibleCrUseOfdist({
+        error: Error()
+      }), dist) : dist)(a.x, a.y, b.x, b.y);
+      if (seg <= 1e-6) continue;
+
+      if (remaining <= seg) {
+        const t = remaining / seg;
+        return {
+          x: a.x + (b.x - a.x) * t,
+          y: a.y + (b.y - a.y) * t
+        };
+      }
+
+      remaining -= seg;
+    }
+
+    return points[points.length - 1];
+  }
+
+  function measurePath(points) {
+    let total = 0;
+
+    for (let i = 1; i < points.length; i++) total += (_crd && dist === void 0 ? (_reportPossibleCrUseOfdist({
+      error: Error()
+    }), dist) : dist)(points[i - 1].x, points[i - 1].y, points[i].x, points[i].y);
+
+    return total;
+  }
+
+  function cubicPoint(a, b, c, d, t) {
+    const u = 1 - t;
+    const a3 = u * u * u,
+          b3 = 3 * u * u * t,
+          c3 = 3 * u * t * t,
+          d3 = t * t * t;
+    return {
+      x: a.x * a3 + b.x * b3 + c.x * c3 + d.x * d3,
+      y: a.y * a3 + b.y * b3 + c.y * c3 + d.y * d3
+    };
+  }
+
+  function smoothBezierPath(points) {
+    if (points.length < 2) return points.map(p => ({
+      x: p.x,
+      y: p.y
+    }));
+    const result = [{
+      x: points[0].x,
+      y: points[0].y
+    }];
+
+    for (let i = 0; i < points.length - 1; i++) {
+      const p0 = points[Math.max(0, i - 1)];
+      const p1 = points[i];
+      const p2 = points[i + 1];
+      const p3 = points[Math.min(points.length - 1, i + 2)];
+      const c1 = {
+        x: p1.x + (p2.x - p0.x) / 6,
+        y: p1.y + (p2.y - p0.y) / 6
+      };
+      const c2 = {
+        x: p2.x - (p3.x - p1.x) / 6,
+        y: p2.y - (p3.y - p1.y) / 6
+      };
+      const steps = Math.max(4, Math.ceil((_crd && dist === void 0 ? (_reportPossibleCrUseOfdist({
+        error: Error()
+      }), dist) : dist)(p1.x, p1.y, p2.x, p2.y) / 8));
+
+      for (let j = 1; j <= steps; j++) result.push(cubicPoint(p1, c1, c2, p2, j / steps));
+    }
+
+    return result;
+  }
+
+  function findScarabRoute(w, hook, start, end, target) {
+    const clearance = w.clawRadiusOf(hook.miner) + 8;
+    const blockers = w.items.filter(it => it !== target && !it.dead && !it.propId).map(it => ({
+      it,
+      rr: (it.r + clearance) * (it.r + clearance)
+    }));
+
+    const clear = (a, b) => {
+      for (const blocker of blockers) {
+        if ((_crd && segPointDistSq === void 0 ? (_reportPossibleCrUseOfsegPointDistSq({
+          error: Error()
+        }), segPointDistSq) : segPointDistSq)(a.x, a.y, b.x, b.y, blocker.it.x, blocker.it.y) <= blocker.rr) return false;
+      }
+
+      return true;
+    };
+
+    if (clear(start, end)) return [start, end];
+    const minX = w.left + 12,
+          maxX = w.right - 12;
+    const minY = w.bottom + 16,
+          maxY = hook.miner.pivotY;
+    const cell = 46;
+    const cols = Math.max(2, Math.ceil((maxX - minX) / cell) + 1);
+    const rows = Math.max(2, Math.ceil((maxY - minY) / cell) + 1);
+
+    const toCell = p => ({
+      c: (_crd && clamp === void 0 ? (_reportPossibleCrUseOfclamp({
+        error: Error()
+      }), clamp) : clamp)(Math.round((p.x - minX) / (maxX - minX) * (cols - 1)), 0, cols - 1),
+      r: (_crd && clamp === void 0 ? (_reportPossibleCrUseOfclamp({
+        error: Error()
+      }), clamp) : clamp)(Math.round((p.y - minY) / (maxY - minY) * (rows - 1)), 0, rows - 1)
+    });
+
+    const toPoint = (c, r) => ({
+      x: minX + c / (cols - 1) * (maxX - minX),
+      y: minY + r / (rows - 1) * (maxY - minY)
+    });
+
+    const startCell = toCell(start),
+          endCell = toCell(end);
+    const startIdx = startCell.r * cols + startCell.c;
+    const endIdx = endCell.r * cols + endCell.c;
+    const blocked = new Uint8Array(cols * rows);
+
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const p = toPoint(c, r);
+
+        for (const blocker of blockers) {
+          const dx = p.x - blocker.it.x,
+                dy = p.y - blocker.it.y;
+
+          if (dx * dx + dy * dy <= blocker.rr) {
+            blocked[r * cols + c] = 1;
+            break;
+          }
+        }
+      }
+    }
+
+    blocked[startIdx] = 0;
+    blocked[endIdx] = 0;
+    if (startIdx === endIdx) return [start, end];
+    const count = cols * rows;
+    const scores = new Float64Array(count);
+    scores.fill(Infinity);
+    scores[startIdx] = 0;
+    const cameFrom = new Int32Array(count);
+    cameFrom.fill(-1);
+    const closed = new Uint8Array(count);
+    const open = [startIdx];
+
+    const heuristic = idx => {
+      const c = idx % cols,
+            r = Math.floor(idx / cols);
+      const dc = Math.abs(c - endCell.c),
+            dr = Math.abs(r - endCell.r);
+      return Math.max(dc, dr) + (Math.SQRT2 - 1) * Math.min(dc, dr);
+    };
+
+    const neighbors = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]];
+    let found = false;
+
+    while (open.length > 0) {
+      let bestOpen = 0;
+      let bestScore = Infinity;
+
+      for (let i = 0; i < open.length; i++) {
+        const score = scores[open[i]] + heuristic(open[i]);
+
+        if (score < bestScore) {
+          bestScore = score;
+          bestOpen = i;
+        }
+      }
+
+      const current = open.splice(bestOpen, 1)[0];
+
+      if (current === endIdx) {
+        found = true;
+        break;
+      }
+
+      closed[current] = 1;
+      const cc = current % cols,
+            cr = Math.floor(current / cols);
+
+      for (const [dc, dr] of neighbors) {
+        const nc = cc + dc,
+              nr = cr + dr;
+        if (nc < 0 || nc >= cols || nr < 0 || nr >= rows) continue;
+        const next = nr * cols + nc;
+        if (blocked[next] || closed[next]) continue;
+        if (dc !== 0 && dr !== 0 && (blocked[cr * cols + nc] || blocked[nr * cols + cc])) continue;
+        const tentative = scores[current] + (dc !== 0 && dr !== 0 ? Math.SQRT2 : 1);
+        if (tentative >= scores[next]) continue;
+        scores[next] = tentative;
+        cameFrom[next] = current;
+        if (open.indexOf(next) < 0) open.push(next);
+      }
+    }
+
+    if (!found) return [start, end];
+    const cells = [endIdx];
+
+    for (let at = endIdx; at !== startIdx;) {
+      at = cameFrom[at];
+      if (at < 0) return [start, end];
+      cells.push(at);
+    }
+
+    cells.reverse();
+    const route = [start];
+
+    for (let i = 1; i < cells.length - 1; i++) {
+      route.push(toPoint(cells[i] % cols, Math.floor(cells[i] / cols)));
+    }
+
+    route.push(end);
+    const simplified = [route[0]];
+    let from = 0;
+
+    while (from < route.length - 1) {
+      let to = route.length - 1;
+
+      while (to > from + 1 && !clear(route[from], route[to])) to--;
+
+      simplified.push(route[to]);
+      from = to;
+    }
+
+    return simplified;
   }
   /**
    * 钩爪状态机：swing → extend → pull/empty → swing
@@ -54,12 +308,16 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     _reporterNs.report("segSegIntersect", "../core/Mathx", _context.meta, extras);
   }
 
-  function _reportPossibleCrUseOfDEG(extras) {
-    _reporterNs.report("DEG", "../core/Mathx", _context.meta, extras);
-  }
-
   function _reportPossibleCrUseOfHook(extras) {
     _reporterNs.report("Hook", "./Models", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfHookPathKind(extras) {
+    _reporterNs.report("HookPathKind", "./Models", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfHookPathPoint(extras) {
+    _reporterNs.report("HookPathPoint", "./Models", _context.meta, extras);
   }
 
   function _reportPossibleCrUseOfItemEntity(extras) {
@@ -80,6 +338,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
   _export({
     tipPosOf: tipPosOf,
+    pointOnPath: pointOnPath,
     HookLogic: void 0
   });
 
@@ -96,7 +355,6 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       dist = _unresolved_3.dist;
       segPointDistSq = _unresolved_3.segPointDistSq;
       segSegIntersect = _unresolved_3.segSegIntersect;
-      DEG = _unresolved_3.DEG;
     }, function (_unresolved_4) {
       redrawItem = _unresolved_4.redrawItem;
     }],
@@ -128,16 +386,13 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           /** 外观动画计时（钻头/锯片旋转） */
           this.tick = 0;
 
-          /** 岩浆虫蜿蜒状态 */
-          this.wormSwayT = 0;
-          this.wormSwayTarget = 0;
+          /** 特殊道具路径：移动、碰撞和绘制共用，伸出与拉回均沿此路径 */
+          this.pathPoints = [];
+          this.pathKind = null;
+          this.fixedPathLength = 0;
 
-          /** 金甲虫寻的目标（非空时钩子沿蜿蜒曲线飞向目标） */
+          /** 金甲虫寻的目标 */
           this.homingTarget = null;
-
-          /** 金甲虫飞行累计行程（蜿蜒相位用） */
-          this.homingDist = 0;
-          this.homingBaseTheta = 0;
 
           /** 鱼叉本次出钩是否已折射 */
           this.harpoonUsed = false;
@@ -150,7 +405,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         /** 出钩（玩家与 AI 共用入口） */
 
 
-        fire(w, theta) {
+        fire(w, theta, forceDirection = false) {
           if (this.state !== 'swing' || this.miner.stunT > 0) return; // 设备过热：3 秒内不能出钩
 
           if (this.miner.overheatT !== undefined && this.miner.overheatT > 0) {
@@ -163,7 +418,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           const amp = (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
             error: Error()
           }), HOOK) : HOOK).swingAmp;
-          this.theta = (_crd && clamp === void 0 ? (_reportPossibleCrUseOfclamp({
+          this.theta = forceDirection ? theta : (_crd && clamp === void 0 ? (_reportPossibleCrUseOfclamp({
             error: Error()
           }), clamp) : clamp)(theta, -amp * 0.99, amp * 0.99);
           const d = dirOf(this.theta);
@@ -180,40 +435,31 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           this.tick = 0;
           this.harpoonUsed = false;
           this.homingTarget = null;
-          this.homingBaseTheta = this.theta;
-          this.wormSwayT = 0;
-          this.wormSwayTarget = 0; // 鱼叉每次出钩消耗一次；本次即使没有可折射目标也按普通钩抓取。
+          this.pathPoints = [];
+          this.pathKind = null;
+          this.fixedPathLength = 0; // 鱼叉每次出钩消耗一次；本次即使没有可折射目标也按普通钩抓取。
 
           this.harpoonActive = (this.miner.harpoonLeft || 0) > 0;
           if (this.harpoonActive) this.miner.harpoonLeft = (this.miner.harpoonLeft || 1) - 1;
-          this.scarabActive = false; // 沙漠金甲虫：锁定最近且已露出沙面的金矿/钻石，成功抓到才消耗次数。
+          this.scarabActive = false; // 金甲虫优先寻找最近金矿，沙层遮蔽不影响锁定；无金矿时退化为最近有价值物体。
 
           if ((this.miner.scarabLeft || 0) > 0) {
-            let best = null;
-            let bd = 1e9;
-
-            for (const it of w.items) {
-              if (it.dead || !it.visible || it.propId || it.frozen) continue;
-              const ok = it.kind === 'goldS' || it.kind === 'goldM' || it.kind === 'goldL' || it.kind === 'diamond';
-              if (!ok) continue;
-              const d = (_crd && dist === void 0 ? (_reportPossibleCrUseOfdist({
-                error: Error()
-              }), dist) : dist)(this.miner.pivotX, this.miner.pivotY, it.x, it.y);
-
-              if (d < bd) {
-                bd = d;
-                best = it;
-              }
-            }
+            const best = this.selectScarabTarget(w);
 
             if (best) {
               this.scarabActive = true;
               this.homingTarget = best;
-              this.homingDist = 0;
+              this.setFixedPath('scarab', this.buildScarabPath(w, best));
               w.fx.float(this.miner.pivotX, this.miner.pivotY + 58, '🐞 甲虫出动!', '#FFD24A', 18);
             }
-          } // 霸体护盾：消耗一次充能
+          } // 岩浆虫只在发射时确定一次规则波浪，途中不叠加随机偏转。
 
+
+          if (!this.homingTarget && w.magmaWormT > 0) {
+            this.setFixedPath('worm', this.buildWormPath());
+          }
+
+          if (this.pathPoints.length > 1) this.updatePathDirection(); // 霸体护盾：消耗一次充能
 
           if (!this.isSide && this.miner.shieldFires > 0) {
             this.miner.shieldFires--;
@@ -230,6 +476,117 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
               hook: this
             });
           }
+        }
+
+        selectScarabTarget(w) {
+          const available = [];
+
+          for (const it of w.items) {
+            if (it.dead || it.propId || it.frozen || it.value <= 0) continue;
+            let held = false;
+
+            for (const hk of w.hooks) {
+              if (hk !== this && (hk.grabbed === it || hk.side && hk.side.grabbed === it)) {
+                held = true;
+                break;
+              }
+            }
+
+            if (!held) available.push(it);
+          }
+
+          const gold = available.filter(it => it.kind === 'goldS' || it.kind === 'goldM' || it.kind === 'goldL');
+          const candidates = gold.length > 0 ? gold : available;
+          let best = null;
+          let bestDist = Infinity;
+
+          for (const it of candidates) {
+            const d = (_crd && dist === void 0 ? (_reportPossibleCrUseOfdist({
+              error: Error()
+            }), dist) : dist)(this.miner.pivotX, this.miner.pivotY, it.x, it.y);
+
+            if (d < bestDist) {
+              bestDist = d;
+              best = it;
+            }
+          }
+
+          return best;
+        }
+
+        buildScarabPath(w, target) {
+          const pivot = {
+            x: this.miner.pivotX,
+            y: this.miner.pivotY
+          };
+          const armTip = {
+            x: pivot.x + this.dirx * (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
+              error: Error()
+            }), HOOK) : HOOK).armLen,
+            y: pivot.y + this.diry * (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
+              error: Error()
+            }), HOOK) : HOOK).armLen
+          };
+          const route = findScarabRoute(w, this, armTip, {
+            x: target.x,
+            y: target.y
+          }, target);
+          return smoothBezierPath([pivot, ...route]);
+        }
+
+        buildWormPath() {
+          const dx = this.dirx,
+                dy = this.diry;
+          const nx = -dy,
+                ny = dx;
+          const steps = Math.ceil((_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
+            error: Error()
+          }), HOOK) : HOOK).maxLen / 6);
+          const points = [];
+
+          for (let i = 0; i <= steps; i++) {
+            const s = i / steps * (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
+              error: Error()
+            }), HOOK) : HOOK).maxLen;
+            const phase = (s - (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
+              error: Error()
+            }), HOOK) : HOOK).armLen) / (_crd && SPECIAL === void 0 ? (_reportPossibleCrUseOfSPECIAL({
+              error: Error()
+            }), SPECIAL) : SPECIAL).wormWavelength * Math.PI * 2;
+            const ramp = (_crd && clamp === void 0 ? (_reportPossibleCrUseOfclamp({
+              error: Error()
+            }), clamp) : clamp)((s - (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
+              error: Error()
+            }), HOOK) : HOOK).armLen) / 80, 0, 1);
+            const off = Math.sin(phase) * (_crd && SPECIAL === void 0 ? (_reportPossibleCrUseOfSPECIAL({
+              error: Error()
+            }), SPECIAL) : SPECIAL).wormAmplitude * ramp;
+            points.push({
+              x: this.miner.pivotX + dx * s + nx * off,
+              y: this.miner.pivotY + dy * s + ny * off
+            });
+          }
+
+          return points;
+        }
+
+        setFixedPath(kind, points) {
+          this.pathKind = kind;
+          this.pathPoints = points;
+          this.fixedPathLength = measurePath(points);
+        }
+
+        updatePathDirection() {
+          if (this.pathPoints.length < 2) return;
+          const a = pointOnPath(this.pathPoints, Math.max(0, this.len - 3));
+          const b = pointOnPath(this.pathPoints, Math.min(this.fixedPathLength, this.len + 3));
+          const dx = b.x - a.x,
+                dy = b.y - a.y;
+          const d = Math.hypot(dx, dy);
+          if (d <= 1e-6) return;
+          this.dirx = dx / d;
+          this.diry = dy / d;
+          this.theta = Math.atan2(this.dirx, -this.diry);
         }
         /** 空钩收回 */
 
@@ -295,9 +652,13 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
                 error: Error()
               }), HOOK) : HOOK).armLen;
               this.state = 'swing';
+              this.pathPoints = [];
+              this.pathKind = null;
+              this.fixedPathLength = 0;
             }
           }
 
+          if (this.state !== 'swing' && this.pathPoints.length > 1) this.updatePathDirection();
           this.tick += dt;
           this.applyMagnet(dt, w); // 火箭燃料：按钩子走过的路程消耗（extend/pull/empty 都算）
 
@@ -367,99 +728,71 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
             this.magnetOffY = 0;
           }
         }
-        /** 金甲虫寻的推进：方向朝目标平滑转向 + 正弦侧摆（蜿蜒曲线），命中即抓 */
+        /** 金甲虫沿预计算的贝塞尔路径推进，只对锁定目标做连续碰撞判定。 */
 
 
         stepHoming(w, move) {
-          const m = this.miner;
           const tgt = this.homingTarget;
+          let heldByOther = false;
 
-          if (tgt.dead || !tgt.visible || tgt.propId) {
-            // 目标没了：空回，不消耗甲虫次数
+          for (const hk of w.hooks) {
+            if (hk !== this && (hk.grabbed === tgt || hk.side && hk.side.grabbed === tgt)) {
+              heldByOther = true;
+              break;
+            }
+          }
+
+          if (tgt.dead || tgt.propId || heldByOther) {
             this.homingTarget = null;
             this.scarabActive = false;
             this.emptyRetract();
             return;
           }
 
-          this.homingDist += move; // 基础方向持续朝目标修正，正弦偏移只用于本次显示，不累积成漂移。
-
-          const want = Math.atan2(tgt.x - m.pivotX, m.pivotY - tgt.y);
-          let d = want - this.homingBaseTheta;
-
-          while (d > Math.PI) d -= Math.PI * 2;
-
-          while (d < -Math.PI) d += Math.PI * 2;
-
-          this.homingBaseTheta += (_crd && clamp === void 0 ? (_reportPossibleCrUseOfclamp({
-            error: Error()
-          }), clamp) : clamp)(d, -move * 0.004, move * 0.004);
-          this.theta = this.homingBaseTheta + Math.sin(this.homingDist * 0.035) * 0.05;
-          const nd = dirOf(this.theta);
-          this.dirx = nd.dx;
-          this.diry = nd.dy;
-          this.len += move;
+          const prevTip = tipPosOf(this);
+          this.len = Math.min(this.fixedPathLength, this.len + move);
+          this.updatePathDirection();
           const tip = tipPosOf(this);
+          const rr = tgt.r + w.clawRadiusOf(this.miner);
 
-          if ((_crd && dist === void 0 ? (_reportPossibleCrUseOfdist({
+          if ((_crd && segPointDistSq === void 0 ? (_reportPossibleCrUseOfsegPointDistSq({
             error: Error()
-          }), dist) : dist)(tip.x, tip.y, tgt.x, tgt.y) <= tgt.r + 10) {
+          }), segPointDistSq) : segPointDistSq)(prevTip.x, prevTip.y, tip.x, tip.y, tgt.x, tgt.y) <= rr * rr) {
             this.grab(w, tgt);
             this.homingTarget = null;
             return;
           }
 
-          if (this.len > (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
-            error: Error()
-          }), HOOK) : HOOK).maxLen) {
+          if (this.len >= this.fixedPathLength - 1e-6) {
             this.homingTarget = null;
+            this.scarabActive = false;
             this.emptyRetract();
           }
         }
 
         stepExtend(w, move) {
           const m = this.miner;
-          const prevTip = tipPosOf(this); // 金甲虫寻的：蜿蜒曲线飞向锁定目标
+          const prevTip = tipPosOf(this);
 
           if (this.homingTarget) {
             this.stepHoming(w, move);
             return;
-          } // 岩浆虫：出钩方向平滑随机偏转（负增益）
-
-
-          if (w.magmaWormT > 0) {
-            this.wormSwayT -= move / w.extSpeedOf(m);
-
-            if (this.wormSwayT <= 0) {
-              this.wormSwayT = (_crd && SPECIAL === void 0 ? (_reportPossibleCrUseOfSPECIAL({
-                error: Error()
-              }), SPECIAL) : SPECIAL).wormSwayStep;
-              this.wormSwayTarget = w.rng.range(-(_crd && SPECIAL === void 0 ? (_reportPossibleCrUseOfSPECIAL({
-                error: Error()
-              }), SPECIAL) : SPECIAL).wormSwayDeg, (_crd && SPECIAL === void 0 ? (_reportPossibleCrUseOfSPECIAL({
-                error: Error()
-              }), SPECIAL) : SPECIAL).wormSwayDeg) * (_crd && DEG === void 0 ? (_reportPossibleCrUseOfDEG({
-                error: Error()
-              }), DEG) : DEG);
-            }
-
-            const sway = this.wormSwayTarget * (move / w.extSpeedOf(m)) / (_crd && SPECIAL === void 0 ? (_reportPossibleCrUseOfSPECIAL({
-              error: Error()
-            }), SPECIAL) : SPECIAL).wormSwayStep;
-            const cos = Math.cos(sway),
-                  sin = Math.sin(sway);
-            const nx = this.dirx * cos - this.diry * sin;
-            const ny = this.dirx * sin + this.diry * cos;
-            this.dirx = nx;
-            this.diry = ny;
           }
 
-          this.len += move;
-          if (this.len > (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
-            error: Error()
-          }), HOOK) : HOOK).maxLen) this.len = (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
-            error: Error()
-          }), HOOK) : HOOK).maxLen;
+          if (this.pathKind === 'worm' && this.pathPoints.length > 1) {
+            this.len = Math.min((_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
+              error: Error()
+            }), HOOK) : HOOK).maxLen, this.fixedPathLength, this.len + move);
+            this.updatePathDirection();
+          } else {
+            this.len += move;
+            if (this.len > (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
+              error: Error()
+            }), HOOK) : HOOK).maxLen) this.len = (_crd && HOOK === void 0 ? (_reportPossibleCrUseOfHOOK({
+              error: Error()
+            }), HOOK) : HOOK).maxLen;
+          }
+
           const tip = tipPosOf(this); // 1) 岩浆改版：碰到火柱 → 设备过热 3 秒（不再烧断）
 
           if (w.lavaHit(tip.x, tip.y)) {

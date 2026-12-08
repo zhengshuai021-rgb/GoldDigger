@@ -1,9 +1,9 @@
-import { Node } from 'cc';
+import { Graphics, Node } from 'cc';
 import { AI_PROFILES, HOOK, ItemKind, ITEMS, levelCfg, MINER_COLORS, SPECIAL, SPECIAL_PROPS, TerrainKind, VS, VS_BUBBLES, BAG_ROLLS } from '../data/Config';
 import { EventBus } from '../core/Events';
 import { Rng } from '../core/Rng';
 import { Sfx } from '../core/Sfx';
-import { clamp, dist } from '../core/Mathx';
+import { clamp, dist, angleTo } from '../core/Mathx';
 import { Hook, ItemEntity, Miner, RunState, World } from './Models';
 import { HookLogic, tipPosOf } from './Hook';
 import { AIController, FireSnapshot } from './AI';
@@ -38,6 +38,7 @@ export class LevelState implements World {
     run: RunState;
     goal: number;
     timeLeft = 60;
+    preciseShotsLeft = 0;
     paused = false;
     over = false;
     won = false;
@@ -69,6 +70,11 @@ export class LevelState implements World {
     private clock = 0;
     private itemIdSeq = 0;
     private cb: LevelCallbacks;
+    private parachuteNode: Node | null = null;
+    private parachuteX = 0;
+    private parachuteY = 0;
+    private parachuteSpawnAt = Number.POSITIVE_INFINITY;
+    private parachuteDone = false;
 
     constructor(parent: Node, run: RunState, sfx: Sfx, cb: LevelCallbacks) {
         this.run = run;
@@ -133,6 +139,7 @@ export class LevelState implements World {
         this.events.on('fire', (snap: FireSnapshot) => {
             for (const c of this.aiCtrls) c.onFireAny(this, snap);
         });
+        if (this.rng.chance(0.4)) this.parachuteSpawnAt = this.rng.range(8, 24);
     }
 
     private buildMiners(): void {
@@ -497,11 +504,87 @@ export class LevelState implements World {
         return true;
     }
 
-    firePlayer(): boolean {
+    firePlayer(target?: { x: number, y: number }): boolean {
         const h = this.playerHook;
         if (h.state !== 'swing' || this.playerMiner.stunT > 0) return false;
-        h.fire(this, h.theta);
-        return this.playerHook.state === 'extend';
+        const precise = this.preciseShotsLeft > 0;
+        const theta = precise && target
+            ? angleTo(this.playerMiner.pivotX, this.playerMiner.pivotY, target.x, target.y)
+            : h.theta;
+        h.fire(this, theta, precise);
+        const fired = this.playerHook.state === 'extend';
+        if (fired) {
+            if (precise) this.preciseShotsLeft--;
+            if (this.run.adAimShotsLeft > 0) this.run.adAimShotsLeft--;
+        }
+        return fired;
+    }
+
+    hasAimAssist(): boolean {
+        return this.run.adAimShotsLeft > 0 || this.preciseShotsLeft > 0;
+    }
+
+    hitParachute(x: number, y: number): boolean {
+        if (!this.parachuteNode || !this.parachuteNode.isValid || this.parachuteDone) return false;
+        return Math.abs(x - this.parachuteX) <= 52 && Math.abs(y - this.parachuteY) <= 70;
+    }
+
+    claimParachute(rewarded: boolean): void {
+        if (this.parachuteDone) return;
+        this.parachuteDone = true;
+        this.clearParachute();
+        if (rewarded) {
+            this.preciseShotsLeft = 3;
+            this.sfx.skill();
+            this.fx.float(this.playerMiner.pivotX, this.playerMiner.pivotY + 62, '🎯 精准出钩 ×3 · 点击目标位置!', '#7AE8FF', 21);
+        }
+    }
+
+    updateParachute(dt: number): void {
+        if (this.parachuteDone) return;
+        if (!this.parachuteNode) {
+            if (this.clock < this.parachuteSpawnAt || this.hasAimAssist()) return;
+            this.parachuteX = this.rng.range(this.left + 100, this.right - 100);
+            this.parachuteY = this.top - 65;
+            this.parachuteNode = UiKit.node(this.root, 'adParachute', this.parachuteX, this.parachuteY);
+            const g = this.parachuteNode.addComponent(Graphics);
+            g.moveTo(-38, 16);
+            g.quadraticCurveTo(-30, 58, 0, 58);
+            g.quadraticCurveTo(30, 58, 38, 16);
+            g.close();
+            g.fillColor = UiKit.color('#E86757');
+            g.fill();
+            g.lineWidth = 3;
+            g.strokeColor = UiKit.color('#FFE0B2');
+            g.stroke();
+            for (const x of [-30, 30]) {
+                g.moveTo(x, 14);
+                g.lineTo(0, -20);
+            }
+            g.strokeColor = UiKit.color('#F4E7CE');
+            g.lineWidth = 2;
+            g.stroke();
+            g.roundRect(-22, -44, 44, 32, 5);
+            g.fillColor = UiKit.color('#FFD24A');
+            g.fill();
+            g.strokeColor = UiKit.color('#8A5428');
+            g.stroke();
+            g.rect(-4, -44, 8, 32);
+            g.fillColor = UiKit.color('#E86757');
+            g.fill();
+            UiKit.label(this.parachuteNode, 0, -62, '点击领取', 14, '#FFFFFF');
+        }
+        this.parachuteY -= 42 * dt;
+        this.parachuteNode.setPosition(this.parachuteX, this.parachuteY, 0);
+        if (this.parachuteY < this.bottom - 90) {
+            this.parachuteDone = true;
+            this.clearParachute();
+        }
+    }
+
+    private clearParachute(): void {
+        if (this.parachuteNode && this.parachuteNode.isValid) this.parachuteNode.destroy();
+        this.parachuteNode = null;
     }
 
     /** ============ 帧驱动 ============ */
@@ -531,6 +614,7 @@ export class LevelState implements World {
         this.terrain.drawMagnetLines(this.items);
         // 特殊关更新（火箭飞越/道具动画/沙面下沉/墨汁/岩浆虫/陨石漂浮）
         this.updateSpecial(dt);
+        this.updateParachute(dt);
         // 地鼠移动
         for (const it of this.items) {
             if (it.dead || it.kind !== 'mole' || it.vx === 0) continue;
@@ -1148,6 +1232,11 @@ export class LevelState implements World {
     /** ============ 物品生成（按矿位扇区均衡投放） ============ */
     private genItems(counts: { [k in ItemKind]?: number }): void {
         const c = { ...counts };
+        if (this.run.adGoldActive) {
+            for (const kind of ['goldS', 'goldM', 'goldL'] as ItemKind[]) {
+                if (c[kind]) c[kind] = c[kind]! * 2;
+            }
+        }
         // 幸运眷顾：额外幸运袋
         const luckN = this.skillCount(this.playerMiner, 'luck');
         if (luckN > 0 && c.bag) c.bag += luckN;

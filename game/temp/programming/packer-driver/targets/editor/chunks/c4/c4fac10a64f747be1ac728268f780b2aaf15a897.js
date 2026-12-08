@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Component, input, Input, ResolutionPolicy, view, Sfx, RunState, MatchScreen, LevelScreen, AltarScreen, UiKit, _dec, _class, _crd, ccclass, Main;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Component, input, Input, ResolutionPolicy, view, Sfx, RunState, MatchScreen, LevelScreen, AltarScreen, UiKit, AdService, _dec, _class, _crd, ccclass, Main;
 
   function _reportPossibleCrUseOfSfx(extras) {
     _reporterNs.report("Sfx", "./core/Sfx", _context.meta, extras);
@@ -39,6 +39,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     _reporterNs.report("UiKit", "./ui/UiKit", _context.meta, extras);
   }
 
+  function _reportPossibleCrUseOfAdService(extras) {
+    _reporterNs.report("AdService", "./ui/AdService", _context.meta, extras);
+  }
+
   return {
     setters: [function (_unresolved_) {
       _reporterNs = _unresolved_;
@@ -64,6 +68,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       AltarScreen = _unresolved_6.AltarScreen;
     }, function (_unresolved_7) {
       UiKit = _unresolved_7.UiKit;
+    }, function (_unresolved_8) {
+      AdService = _unresolved_8.AdService;
     }],
     execute: function () {
       _crd = true;
@@ -92,10 +98,14 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           this.screen = null;
           this.screenName = null;
           this.activeLevel = null;
+          this.ads = void 0;
         }
 
         start() {
           view.setDesignResolutionSize(1280, 720, ResolutionPolicy.FIXED_HEIGHT);
+          this.ads = new (_crd && AdService === void 0 ? (_reportPossibleCrUseOfAdService({
+            error: Error()
+          }), AdService) : AdService)(this.node);
           input.on(Input.EventType.TOUCH_START, this.onTouchStart, this);
           input.on(Input.EventType.TOUCH_END, this.onTouchEnd, this);
           input.on(Input.EventType.KEY_DOWN, this.onKey, this);
@@ -115,6 +125,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           window.__gd = {
             main: this,
             run: this.run,
+            ads: this.ads,
             goto: n => this.goto(n),
             fire: () => this.activeLevel && !this.activeLevel.lv.over ? this.activeLevel.lv.firePlayer() : false,
             info: () => ({
@@ -146,6 +157,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
             sceneRoot: this.node,
             run: this.run,
             sfx: this.sfx,
+            ads: this.ads,
             goto: n => this.goto(n)
           };
         }
@@ -173,7 +185,14 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         }
 
         update(dt) {
-          if (this.screen) this.screen.update(Math.min(dt, 1 / 30));
+          const step = Math.min(dt, 1 / 30);
+
+          if (this.ads.isOpen) {
+            this.ads.update(step);
+            return;
+          }
+
+          if (this.screen) this.screen.update(step);
         }
 
         toWorld(e) {
@@ -190,15 +209,23 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
         onTouchStart(e) {
           const p = this.toWorld(e);
+
+          if (this.ads.isOpen) {
+            this.ads.touchStart(p.x, p.y);
+            return;
+          }
+
           if (this.screen) this.screen.touchStart(p.x, p.y);
         }
 
         onTouchEnd(e) {
+          if (this.ads.isOpen) return;
           const p = this.toWorld(e);
           if (this.screen) this.screen.touchEnd(p.x, p.y);
         }
 
         onKey(e) {
+          if (this.ads.isOpen) return;
           if (this.screen) this.screen.key(e.keyCode);
         }
 

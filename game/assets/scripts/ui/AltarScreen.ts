@@ -34,7 +34,7 @@ interface AiGrab {
     fromY: number;
 }
 
-/** 技能祭坛：四个共享技能球，每人最多钩选一个，未获得技能时不补发 */
+/** 技能祭坛：四个共享技能球，每人最多钩选一个；正常未获得技能时不补发，广告补救除外 */
 export class AltarScreen extends ScreenBase {
     private rng: Rng;
     private fx: Effects;
@@ -57,6 +57,9 @@ export class AltarScreen extends ScreenBase {
     private hookDiry = -1;
     private grabbed: AltarOrb | null = null;
     private swingT = 0;
+    private remedyOffered = false;
+    private remedyResolved = false;
+    private remedyPanel: Node | null = null;
 
     constructor(ctx: Ctx) {
         super(ctx);
@@ -244,6 +247,10 @@ export class AltarScreen extends ScreenBase {
         if (this.timeoutHandled) {
             if (!this.playerDone && this.hookState !== 'swing') return;
             if (this.aiGrabs.some(g => g.phase < 2)) return;
+            if (!this.playerDone) {
+                if (!this.remedyOffered) this.offerRemedy();
+                if (!this.remedyResolved) return;
+            }
         } else if (this.chosenSlots.size < 4) return;
         this.transitioning = true;
         this.delay(1.7, () => {
@@ -256,6 +263,64 @@ export class AltarScreen extends ScreenBase {
         if (this.timeoutHandled || this.transitioning) return;
         this.timeoutHandled = true;
         this.checkAllChosen();
+    }
+
+    private offerRemedy(): void {
+        this.remedyOffered = true;
+        this.ctx.ads.showOffer({
+            title: '技能祭坛补救',
+            reward: '获得一次额外技能选择机会',
+            detail: '广告完成后由你从 3 个候选技能中主动选择 1 个\n不自动随机补发，跳过则本关保持无技能',
+            skipText: '放弃补选',
+            onClose: (rewarded) => {
+                if (rewarded) this.showRemedyChoices();
+                else {
+                    this.remedyResolved = true;
+                    this.checkAllChosen();
+                }
+            },
+        });
+    }
+
+    private showRemedyChoices(): void {
+        const pool = SKILLS.filter(s => s.stackable || this.ctx.run.playerSkills.indexOf(s.id) < 0);
+        if (pool.length === 0) {
+            this.remedyResolved = true;
+            this.checkAllChosen();
+            return;
+        }
+        const choices: SkillDef[] = [];
+        while (choices.length < 3 && pool.length > 0) {
+            const index = this.rng.int(0, pool.length - 1);
+            choices.push(pool.splice(index, 1)[0]);
+        }
+        this.btns.clear();
+        this.remedyPanel = UiKit.panel(this.root, 0, 0, 820, 400, '#211A32', '#C88CFF', 252);
+        UiKit.label(this.remedyPanel, 0, 156, '✨ 广告奖励：技能补选', 30, '#E2B8FF');
+        UiKit.label(this.remedyPanel, 0, 112, '主动选择 1 个技能 · 从下一关生效', 18, '#C8CCD8');
+        for (let i = 0; i < choices.length; i++) {
+            const skill = choices[i];
+            const x = -260 + i * 260;
+            UiKit.label(this.remedyPanel, x, 66, `${skill.emoji} ${skill.name}`, 21, TIER_COLORS[skill.tier]);
+            const desc = skill.desc.length > 18 ? skill.desc.substring(0, 17) + '…' : skill.desc;
+            UiKit.label(this.remedyPanel, x, 30, desc, 14, '#AFA8C0');
+            UiKit.button(this.remedyPanel, this.btns, x, -40, 220, 52, `选择 ${skill.name}`, 18, () => {
+                this.closeRemedyChoices();
+                this.remedyResolved = true;
+                this.grant(skill);
+            }, '#544078', '#FFFFFF', '#A67AD0');
+        }
+        UiKit.button(this.remedyPanel, this.btns, 0, -150, 220, 42, '明确放弃技能', 17, () => {
+            this.closeRemedyChoices();
+            this.remedyResolved = true;
+            this.checkAllChosen();
+        }, '#383143', '#C8CCD8', '#61566F');
+    }
+
+    private closeRemedyChoices(): void {
+        this.btns.clear();
+        if (this.remedyPanel && this.remedyPanel.isValid) this.remedyPanel.destroy();
+        this.remedyPanel = null;
     }
 
     private countSkill(skills: string[], id: string): number {

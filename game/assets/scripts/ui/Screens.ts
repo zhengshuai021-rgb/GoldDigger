@@ -2,12 +2,14 @@ import { Layers, Node, UITransform } from 'cc';
 import { Sfx } from '../core/Sfx';
 import { RunState } from '../game/Models';
 import { ButtonList } from './UiKit';
+import { AdService } from './AdService';
 
 /** 屏幕上下文：由 Main 提供 */
 export interface Ctx {
     sceneRoot: Node;
     run: RunState;
     sfx: Sfx;
+    ads: AdService;
     goto: (name: ScreenName) => void;
 }
 

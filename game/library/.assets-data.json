@@ -138,5 +138,10 @@
     "url": "db://assets/scripts/ui/SpecialScenery.ts",
     "value": {},
     "versionCode": 1
+  },
+  "b8f47f0e-2f4a-4c56-9e65-9d1b0c8f7a31": {
+    "url": "db://assets/scripts/ui/AdService.ts",
+    "value": {},
+    "versionCode": 1
   }
 }

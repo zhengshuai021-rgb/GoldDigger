@@ -21,6 +21,7 @@
             "scripts\\game\\LevelState.ts",
             "scripts\\game\\Models.ts",
             "scripts\\game\\Terrain.ts",
+            "scripts\\ui\\AdService.ts",
             "scripts\\ui\\AltarScreen.ts",
             "scripts\\ui\\LevelScreen.ts",
             "scripts\\ui\\MatchScreen.ts",

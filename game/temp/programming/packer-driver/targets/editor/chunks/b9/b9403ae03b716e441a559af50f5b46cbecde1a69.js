@@ -1,7 +1,7 @@
 System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7", "__unresolved_8", "__unresolved_9", "__unresolved_10"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, AI_PROFILES, HOOK, ITEMS, levelCfg, MINER_COLORS, SPECIAL, SPECIAL_PROPS, VS, VS_BUBBLES, BAG_ROLLS, EventBus, Rng, clamp, dist, HookLogic, tipPosOf, AIController, TerrainManager, Effects, drawKeyOf, makeItemNode, redrawItem, UiKit, LevelState, _crd;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, Graphics, AI_PROFILES, HOOK, ITEMS, levelCfg, MINER_COLORS, SPECIAL, SPECIAL_PROPS, VS, VS_BUBBLES, BAG_ROLLS, EventBus, Rng, clamp, dist, angleTo, HookLogic, tipPosOf, AIController, TerrainManager, Effects, drawKeyOf, makeItemNode, redrawItem, UiKit, LevelState, _crd;
 
   function _reportPossibleCrUseOfAI_PROFILES(extras) {
     _reporterNs.report("AI_PROFILES", "../data/Config", _context.meta, extras);
@@ -69,6 +69,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
   function _reportPossibleCrUseOfdist(extras) {
     _reporterNs.report("dist", "../core/Mathx", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfangleTo(extras) {
+    _reporterNs.report("angleTo", "../core/Mathx", _context.meta, extras);
   }
 
   function _reportPossibleCrUseOfHook(extras) {
@@ -140,6 +144,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       _cclegacy = _cc.cclegacy;
       __checkObsolete__ = _cc.__checkObsolete__;
       __checkObsoleteInNamespace__ = _cc.__checkObsoleteInNamespace__;
+      Graphics = _cc.Graphics;
     }, function (_unresolved_2) {
       AI_PROFILES = _unresolved_2.AI_PROFILES;
       HOOK = _unresolved_2.HOOK;
@@ -158,6 +163,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     }, function (_unresolved_5) {
       clamp = _unresolved_5.clamp;
       dist = _unresolved_5.dist;
+      angleTo = _unresolved_5.angleTo;
     }, function (_unresolved_6) {
       HookLogic = _unresolved_6.HookLogic;
       tipPosOf = _unresolved_6.tipPosOf;
@@ -179,7 +185,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
       _cclegacy._RF.push({}, "469e5MjaLtLwKC2mNz8otoU", "LevelState", undefined);
 
-      __checkObsolete__(['Node']);
+      __checkObsolete__(['Graphics', 'Node']);
 
       /** 关卡世界：逻辑总控（渲染 HUD 由 LevelScreen 负责） */
       _export("LevelState", LevelState = class LevelState {
@@ -205,6 +211,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           this.run = void 0;
           this.goal = void 0;
           this.timeLeft = 60;
+          this.preciseShotsLeft = 0;
           this.paused = false;
           this.over = false;
           this.won = false;
@@ -243,6 +250,11 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           this.clock = 0;
           this.itemIdSeq = 0;
           this.cb = void 0;
+          this.parachuteNode = null;
+          this.parachuteX = 0;
+          this.parachuteY = 0;
+          this.parachuteSpawnAt = Number.POSITIVE_INFINITY;
+          this.parachuteDone = false;
           this.levelElapsed = 0;
           this.run = run;
           this.sfx = sfx;
@@ -331,6 +343,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           this.events.on('fire', snap => {
             for (const c of this.aiCtrls) c.onFireAny(this, snap);
           });
+          if (this.rng.chance(0.4)) this.parachuteSpawnAt = this.rng.range(8, 24);
         }
 
         buildMiners() {
@@ -828,11 +841,111 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           return true;
         }
 
-        firePlayer() {
+        firePlayer(target) {
           const h = this.playerHook;
           if (h.state !== 'swing' || this.playerMiner.stunT > 0) return false;
-          h.fire(this, h.theta);
-          return this.playerHook.state === 'extend';
+          const precise = this.preciseShotsLeft > 0;
+          const theta = precise && target ? (_crd && angleTo === void 0 ? (_reportPossibleCrUseOfangleTo({
+            error: Error()
+          }), angleTo) : angleTo)(this.playerMiner.pivotX, this.playerMiner.pivotY, target.x, target.y) : h.theta;
+          h.fire(this, theta, precise);
+          const fired = this.playerHook.state === 'extend';
+
+          if (fired) {
+            if (precise) this.preciseShotsLeft--;
+            if (this.run.adAimShotsLeft > 0) this.run.adAimShotsLeft--;
+          }
+
+          return fired;
+        }
+
+        hasAimAssist() {
+          return this.run.adAimShotsLeft > 0 || this.preciseShotsLeft > 0;
+        }
+
+        hitParachute(x, y) {
+          if (!this.parachuteNode || !this.parachuteNode.isValid || this.parachuteDone) return false;
+          return Math.abs(x - this.parachuteX) <= 52 && Math.abs(y - this.parachuteY) <= 70;
+        }
+
+        claimParachute(rewarded) {
+          if (this.parachuteDone) return;
+          this.parachuteDone = true;
+          this.clearParachute();
+
+          if (rewarded) {
+            this.preciseShotsLeft = 3;
+            this.sfx.skill();
+            this.fx.float(this.playerMiner.pivotX, this.playerMiner.pivotY + 62, '🎯 精准出钩 ×3 · 点击目标位置!', '#7AE8FF', 21);
+          }
+        }
+
+        updateParachute(dt) {
+          if (this.parachuteDone) return;
+
+          if (!this.parachuteNode) {
+            if (this.clock < this.parachuteSpawnAt || this.hasAimAssist()) return;
+            this.parachuteX = this.rng.range(this.left + 100, this.right - 100);
+            this.parachuteY = this.top - 65;
+            this.parachuteNode = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).node(this.root, 'adParachute', this.parachuteX, this.parachuteY);
+            const g = this.parachuteNode.addComponent(Graphics);
+            g.moveTo(-38, 16);
+            g.quadraticCurveTo(-30, 58, 0, 58);
+            g.quadraticCurveTo(30, 58, 38, 16);
+            g.close();
+            g.fillColor = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).color('#E86757');
+            g.fill();
+            g.lineWidth = 3;
+            g.strokeColor = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).color('#FFE0B2');
+            g.stroke();
+
+            for (const x of [-30, 30]) {
+              g.moveTo(x, 14);
+              g.lineTo(0, -20);
+            }
+
+            g.strokeColor = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).color('#F4E7CE');
+            g.lineWidth = 2;
+            g.stroke();
+            g.roundRect(-22, -44, 44, 32, 5);
+            g.fillColor = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).color('#FFD24A');
+            g.fill();
+            g.strokeColor = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).color('#8A5428');
+            g.stroke();
+            g.rect(-4, -44, 8, 32);
+            g.fillColor = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).color('#E86757');
+            g.fill();
+            (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
+              error: Error()
+            }), UiKit) : UiKit).label(this.parachuteNode, 0, -62, '点击领取', 14, '#FFFFFF');
+          }
+
+          this.parachuteY -= 42 * dt;
+          this.parachuteNode.setPosition(this.parachuteX, this.parachuteY, 0);
+
+          if (this.parachuteY < this.bottom - 90) {
+            this.parachuteDone = true;
+            this.clearParachute();
+          }
+        }
+
+        clearParachute() {
+          if (this.parachuteNode && this.parachuteNode.isValid) this.parachuteNode.destroy();
+          this.parachuteNode = null;
         }
         /** ============ 帧驱动 ============ */
 
@@ -865,7 +978,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           this.terrain.update(dt, this.items);
           this.terrain.drawMagnetLines(this.items); // 特殊关更新（火箭飞越/道具动画/沙面下沉/墨汁/岩浆虫/陨石漂浮）
 
-          this.updateSpecial(dt); // 地鼠移动
+          this.updateSpecial(dt);
+          this.updateParachute(dt); // 地鼠移动
 
           for (const it of this.items) {
             if (it.dead || it.kind !== 'mole' || it.vx === 0) continue;
@@ -1758,7 +1872,14 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
         genItems(counts) {
           const c = { ...counts
-          }; // 幸运眷顾：额外幸运袋
+          };
+
+          if (this.run.adGoldActive) {
+            for (const kind of ['goldS', 'goldM', 'goldL']) {
+              if (c[kind]) c[kind] = c[kind] * 2;
+            }
+          } // 幸运眷顾：额外幸运袋
+
 
           const luckN = this.skillCount(this.playerMiner, 'luck');
           if (luckN > 0 && c.bag) c.bag += luckN;

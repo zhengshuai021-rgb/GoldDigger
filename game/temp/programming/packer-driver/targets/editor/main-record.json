@@ -1,7 +1,7 @@
 {
   "modules": {
     "cce:/internal/x/cc": {
-      "mTimestamp": 10733.5665,
+      "mTimestamp": 11068.8612,
       "chunkId": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b",
       "imports": [
         {
@@ -997,7 +997,7 @@
       ]
     },
     "cce:/internal/x/prerequisite-imports": {
-      "mTimestamp": 13258.6549,
+      "mTimestamp": 14090.107,
       "chunkId": "6d8fd2b0177941b032ddc0733af48a561fb60657",
       "imports": [
         {
@@ -1267,7 +1267,7 @@
           }
         },
         {
-          "value": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts",
+          "value": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts",
           "resolved": "__unresolved_19",
           "loc": {
             "start": {
@@ -1276,45 +1276,45 @@
             },
             "end": {
               "line": 5,
-              "column": 2157
+              "column": 2155
+            }
+          }
+        },
+        {
+          "value": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts",
+          "resolved": "__unresolved_20",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 2171
+            },
+            "end": {
+              "line": 5,
+              "column": 2244
             }
           }
         },
         {
           "value": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts",
-          "resolved": "__unresolved_20",
+          "resolved": "__unresolved_21",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2173
+              "column": 2260
             },
             "end": {
               "line": 5,
-              "column": 2246
+              "column": 2333
             }
           }
         },
         {
           "value": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts",
-          "resolved": "__unresolved_21",
-          "loc": {
-            "start": {
-              "line": 5,
-              "column": 2262
-            },
-            "end": {
-              "line": 5,
-              "column": 2335
-            }
-          }
-        },
-        {
-          "value": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts",
           "resolved": "__unresolved_22",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2351
+              "column": 2349
             },
             "end": {
               "line": 5,
@@ -1323,7 +1323,7 @@
           }
         },
         {
-          "value": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts",
+          "value": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts",
           "resolved": "__unresolved_23",
           "loc": {
             "start": {
@@ -1332,35 +1332,49 @@
             },
             "end": {
               "line": 5,
-              "column": 2507
+              "column": 2509
+            }
+          }
+        },
+        {
+          "value": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts",
+          "resolved": "__unresolved_24",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 2525
+            },
+            "end": {
+              "line": 5,
+              "column": 2594
             }
           }
         },
         {
           "value": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts",
-          "resolved": "__unresolved_24",
+          "resolved": "__unresolved_25",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2523
+              "column": 2610
             },
             "end": {
               "line": 5,
-              "column": 2599
+              "column": 2686
             }
           }
         },
         {
           "value": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts",
-          "resolved": "__unresolved_25",
+          "resolved": "__unresolved_26",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2615
+              "column": 2702
             },
             "end": {
               "line": 5,
-              "column": 2682
+              "column": 2769
             }
           }
         }
@@ -1497,6 +1511,13 @@
           "resolved": {
             "type": "module",
             "url": "file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts"
           },
           "messages": []
         },
@@ -2115,7 +2136,7 @@
     },
     "file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts": {
       "mTimestamp": {
-        "mtime": 1796356792561.1516,
+        "mtime": 1796703704439.6228,
         "uuid": "9e3431cc-5424-4d7f-ba3f-7168b2f04da5"
       },
       "chunkId": "c4fac10a64f747be1ac728268f780b2aaf15a897",
@@ -2226,6 +2247,20 @@
               "column": 34
             }
           }
+        },
+        {
+          "value": "./ui/AdService",
+          "resolved": "__unresolved_7",
+          "loc": {
+            "start": {
+              "line": 9,
+              "column": 26
+            },
+            "end": {
+              "line": 9,
+              "column": 42
+            }
+          }
         }
       ],
       "type": "esm",
@@ -2297,6 +2332,13 @@
           "resolved": {
             "type": "module",
             "url": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts"
           },
           "messages": []
         }
@@ -2392,7 +2434,7 @@
     },
     "file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts": {
       "mTimestamp": {
-        "mtime": 1796363707315.454,
+        "mtime": 1796698749502.5535,
         "uuid": "438cfc16-0cde-4927-86ba-3fdec6db032d"
       },
       "chunkId": "1499be3984d4abf7dc2871d88515fa0e24cb8ae1",
@@ -2605,7 +2647,7 @@
     },
     "file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts": {
       "mTimestamp": {
-        "mtime": 1796363590422.8545,
+        "mtime": 1796704035324.9204,
         "uuid": "9f5bfc38-3d35-4f68-82d3-9a7ef3b611ea"
       },
       "chunkId": "70bd2ec61bd58d5755b34153a4db41e8759d86df",
@@ -2637,11 +2679,11 @@
           "loc": {
             "start": {
               "line": 2,
-              "column": 86
+              "column": 61
             },
             "end": {
               "line": 2,
-              "column": 101
+              "column": 76
             }
           }
         },
@@ -2806,7 +2848,7 @@
     },
     "file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts": {
       "mTimestamp": {
-        "mtime": 1796354203774.6108,
+        "mtime": 1796704361381.5532,
         "uuid": "469e5323-68bb-4bc0-a0b6-98dcfca2da14"
       },
       "chunkId": "b9403ae03b716e441a559af50f5b46cbecde1a69",
@@ -2820,6 +2862,19 @@
         },
         {
           "value": "cc"
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 1,
+              "column": 31
+            },
+            "end": {
+              "line": 1,
+              "column": 35
+            }
+          }
         },
         {
           "value": "../data/Config",
@@ -2869,11 +2924,11 @@
           "loc": {
             "start": {
               "line": 6,
-              "column": 28
+              "column": 37
             },
             "end": {
               "line": 6,
-              "column": 43
+              "column": 52
             }
           }
         },
@@ -2988,6 +3043,13 @@
         {
           "resolved": {
             "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
             "url": "file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts"
           },
           "messages": []
@@ -3059,7 +3121,7 @@
     },
     "file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts": {
       "mTimestamp": {
-        "mtime": 1796371410012.8413,
+        "mtime": 1796704023137.0916,
         "uuid": "6762cdba-bfb9-4655-8038-849c89e6627b"
       },
       "chunkId": "e30fe33078624f696ca478d46c9abdd7806a2030",
@@ -3219,7 +3281,7 @@
     },
     "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts": {
       "mTimestamp": {
-        "mtime": 1796372421105.9304,
+        "mtime": 1796704536107.695,
         "uuid": "b67cfb05-1479-4972-a054-ba8c1a56fc65"
       },
       "chunkId": "d81639b56112054adea98e5ad9df1aecb6b1037c",
@@ -3449,7 +3511,7 @@
     },
     "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts": {
       "mTimestamp": {
-        "mtime": 1796372421093.3818,
+        "mtime": 1796704390664.327,
         "uuid": "272e2220-f30f-47bd-b837-69186efffa8e"
       },
       "chunkId": "6adda045c6c51e28da24c4c4cef88901fa5f6263",
@@ -3496,11 +3558,11 @@
           "loc": {
             "start": {
               "line": 3,
-              "column": 51
+              "column": 57
             },
             "end": {
               "line": 3,
-              "column": 67
+              "column": 73
             }
           }
         },
@@ -3547,15 +3609,29 @@
           }
         },
         {
-          "value": "./MinerView",
+          "value": "../game/Hook",
           "resolved": "__unresolved_5",
           "loc": {
             "start": {
               "line": 7,
-              "column": 115
+              "column": 25
             },
             "end": {
               "line": 7,
+              "column": 39
+            }
+          }
+        },
+        {
+          "value": "./MinerView",
+          "resolved": "__unresolved_6",
+          "loc": {
+            "start": {
+              "line": 8,
+              "column": 115
+            },
+            "end": {
+              "line": 8,
               "column": 128
             }
           }
@@ -3629,6 +3705,13 @@
         {
           "resolved": {
             "type": "module",
+            "url": "file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
             "url": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts"
           },
           "messages": []
@@ -3637,7 +3720,7 @@
     },
     "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts": {
       "mTimestamp": {
-        "mtime": 1796297816910.3826,
+        "mtime": 1796704641468.905,
         "uuid": "ee99b600-116e-411c-a58e-77af56a1559e"
       },
       "chunkId": "121ac107c4254681d956d3ad129b6859b4121d25",
@@ -3764,7 +3847,7 @@
     },
     "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts": {
       "mTimestamp": {
-        "mtime": 1796372435155.9248,
+        "mtime": 1796698947429.0564,
         "uuid": "2fb4a42e-a643-4195-9ea4-53888064f2a3"
       },
       "chunkId": "e196cdc2217a36553e7ee3c44639f716a445ffc5",
@@ -3911,7 +3994,7 @@
     },
     "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts": {
       "mTimestamp": {
-        "mtime": 1796121829722.4136,
+        "mtime": 1796703658772.0044,
         "uuid": "efd94e98-a9dc-4d6c-86a6-1bd460bbc4fc"
       },
       "chunkId": "c8a57e65888cf5c7093ff54684adbf09cb69b095",
@@ -3993,6 +4076,70 @@
         }
       ]
     },
+    "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts": {
+      "mTimestamp": {
+        "mtime": 1796356445321.5674,
+        "uuid": "75bc10b1-2ecc-48ea-b9b1-c0b26fd0a768"
+      },
+      "chunkId": "346834d1bfc62c66e206803c3f4aa592936d74cb",
+      "imports": [
+        {
+          "value": "cce:/internal/code-quality/cr.mjs",
+          "resolved": "__unresolved_0"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "./UiKit",
+          "resolved": "__unresolved_1",
+          "loc": {
+            "start": {
+              "line": 3,
+              "column": 22
+            },
+            "end": {
+              "line": 3,
+              "column": 31
+            }
+          }
+        }
+      ],
+      "type": "esm",
+      "resolutions": [
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/code-quality/cr.mjs"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts"
+          },
+          "messages": []
+        }
+      ]
+    },
     "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts": {
       "mTimestamp": {
         "mtime": 1796122437360.4192,
@@ -4046,18 +4193,18 @@
       ]
     },
     "cce:/internal/code-quality/cr.mjs": {
-      "mTimestamp": 1796612074739,
+      "mTimestamp": 1796705643427,
       "chunkId": "6a5019a719a9014c047e67aa1cf34453ab8392ce",
       "imports": [],
       "type": "esm",
       "resolutions": []
     },
-    "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts": {
+    "file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts": {
       "mTimestamp": {
-        "mtime": 1796356445321.5674,
-        "uuid": "75bc10b1-2ecc-48ea-b9b1-c0b26fd0a768"
+        "mtime": 1796705622607.4702,
+        "uuid": "b8f47f0e-2f4a-4c56-9e65-9d1b0c8f7a31"
       },
-      "chunkId": "346834d1bfc62c66e206803c3f4aa592936d74cb",
+      "chunkId": "9359d76a23dd905ea0755c661ebef16ba10bbb30",
       "imports": [
         {
           "value": "cce:/internal/code-quality/cr.mjs",
@@ -4070,16 +4217,29 @@
           "value": "cc"
         },
         {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 1,
+              "column": 38
+            },
+            "end": {
+              "line": 1,
+              "column": 42
+            }
+          }
+        },
+        {
           "value": "./UiKit",
           "resolved": "__unresolved_1",
           "loc": {
             "start": {
-              "line": 3,
-              "column": 22
+              "line": 2,
+              "column": 34
             },
             "end": {
-              "line": 3,
-              "column": 31
+              "line": 2,
+              "column": 43
             }
           }
         }
@@ -4090,6 +4250,13 @@
           "resolved": {
             "type": "module",
             "url": "cce:/internal/code-quality/cr.mjs"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
           },
           "messages": []
         },

@@ -64,8 +64,8 @@ export namespace CfgGlobal {
         readonly transmuteTimes: number;
         readonly transmuteMul: number;
         readonly wormTime: number;
-        readonly wormSwayDeg: number;
-        readonly wormSwayStep: number;
+        readonly wormAmplitude: number;
+        readonly wormWavelength: number;
         readonly propRespawnMin: number;
         readonly propRespawnMax: number;
     }

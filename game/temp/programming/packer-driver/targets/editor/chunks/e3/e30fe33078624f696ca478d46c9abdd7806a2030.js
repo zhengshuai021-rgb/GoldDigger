@@ -66,9 +66,15 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
 
           /** 每关结束时的 4 人分数快照（结算/通关回顾用） */
           this.levelHistory = [];
+          this.adAimShotsLeft = 0;
+          this.adGoldNext = false;
+          this.adGoldActive = false;
+          this.adAimManualNext = false;
         }
 
         reset() {
+          const goldNext = this.adGoldNext;
+          const manualAimNext = this.adAimManualNext;
           this.levelIndex = 0;
           this.aiNames = (_crd && AI_NAMES === void 0 ? (_reportPossibleCrUseOfAI_NAMES({
             error: Error()
@@ -84,6 +90,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
           this.totalScores = [0, 0, 0, 0];
           this.levelsCleared = 0;
           this.levelHistory = [];
+          this.adAimShotsLeft = 0;
+          this.adGoldNext = false;
+          this.adGoldActive = goldNext;
+          this.adAimManualNext = manualAimNext;
         }
 
       });

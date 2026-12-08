@@ -1,27 +1,27 @@
-10:54:45.366 debug: 2026/12/7 10:54:45
-10:54:45.367 debug: Project: E:\clawproject\goldDigger\game
-10:54:45.367 debug: Targets: editor,preview
-10:54:45.371 debug: Incremental file seems great.
-10:54:45.372 debug: Engine path: C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine
-10:54:45.389 debug: Initializing target [Editor]
-10:54:45.389 debug: Loading cache
-10:54:45.391 debug: Loading cache costs 2.0509000000001834ms.
-10:54:45.392 debug: Engine features shipped in editor: base,gfx-webgl,gfx-webgl2,gfx-empty,gfx-webgpu,3d,animation,skeletal-animation,2d,rich-text,mask,graphics,ui-skew,ui,affine-transform,sorting-2d,particle,particle-2d,physics-framework,physics-cannon,physics-physx,physics-ammo,physics-builtin,physics-2d-framework,physics-2d-box2d-jsb,physics-2d-box2d,physics-2d-builtin,physics-2d-box2d-wasm,intersection-2d,primitive,profiler,occlusion-query,geometry-renderer,debug-renderer,audio,video,xr,light-probe,terrain,webview,tween,tiled-map,vendor-google,spine-3.8,spine-4.2,dragon-bones,marionette,procedural-animation,custom-pipeline,custom-pipeline-builtin-scripts,custom-pipeline-post-process,legacy-pipeline,websocket,websocket-server,meshopt
-10:54:45.392 debug: Our import map(foo:/bar): {
+12:54:14.403 debug: 2026/12/8 12:54:14
+12:54:14.403 debug: Project: E:\clawproject\goldDigger\game
+12:54:14.403 debug: Targets: editor,preview
+12:54:14.408 debug: Incremental file seems great.
+12:54:14.409 debug: Engine path: C:\ProgramData\cocos\editors\Creator\3.8.8\resources\resources\3d\engine
+12:54:14.424 debug: Initializing target [Editor]
+12:54:14.425 debug: Loading cache
+12:54:14.426 debug: Loading cache costs 1.7445999999999913ms.
+12:54:14.427 debug: Engine features shipped in editor: base,gfx-webgl,gfx-webgl2,gfx-empty,gfx-webgpu,3d,animation,skeletal-animation,2d,rich-text,mask,graphics,ui-skew,ui,affine-transform,sorting-2d,particle,particle-2d,physics-framework,physics-cannon,physics-physx,physics-ammo,physics-builtin,physics-2d-framework,physics-2d-box2d-jsb,physics-2d-box2d,physics-2d-builtin,physics-2d-box2d-wasm,intersection-2d,primitive,profiler,occlusion-query,geometry-renderer,debug-renderer,audio,video,xr,light-probe,terrain,webview,tween,tiled-map,vendor-google,spine-3.8,spine-4.2,dragon-bones,marionette,procedural-animation,custom-pipeline,custom-pipeline-builtin-scripts,custom-pipeline-post-process,legacy-pipeline,websocket,websocket-server,meshopt
+12:54:14.427 debug: Our import map(foo:/bar): {
   "imports": {
     "cc": "cce:/internal/x/cc"
   }
 }
-10:54:45.392 debug: Initializing target [Preview]
-10:54:45.393 debug: Loading cache
-10:54:45.394 debug: Loading cache costs 1.7328999999990629ms.
-10:54:45.395 debug: Our import map(foo:/bar): {
+12:54:14.427 debug: Initializing target [Preview]
+12:54:14.428 debug: Loading cache
+12:54:14.431 debug: Loading cache costs 3.2115999999987253ms.
+12:54:14.431 debug: Our import map(foo:/bar): {
   "imports": {
     "cc": "cce:/internal/x/cc"
   }
 }
-10:54:45.442 debug: Sync engine features: 2d,affine-transform,animation,audio,base,custom-pipeline,dragon-bones,gfx-webgl,gfx-webgl2,graphics,intersection-2d,mask,particle-2d,physics-2d-box2d,profiler,rich-text,spine-3.8,tiled-map,tween,ui,video,webview
-10:54:45.444 debug: Reset databases. Enumerated domains: [
+12:54:14.514 debug: Sync engine features: 2d,affine-transform,animation,audio,base,custom-pipeline,dragon-bones,gfx-webgl,gfx-webgl2,graphics,intersection-2d,mask,particle-2d,physics-2d-box2d,profiler,rich-text,spine-3.8,tiled-map,tween,ui,video,webview
+12:54:14.517 debug: Reset databases. Enumerated domains: [
   {
     "root": "db://internal/",
     "physical": "C:\\ProgramData\\cocos\\editors\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\editor\\assets"
@@ -31,514 +31,540 @@
     "physical": "E:\\clawproject\\goldDigger\\game\\assets"
   }
 ]
-10:54:45.445 debug: Our import map(foo:/bar): {
+12:54:14.517 debug: Our import map(foo:/bar): {
   "imports": {
     "cc": "cce:/internal/x/cc",
     "db://internal/": "file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/",
     "db://assets/": "file:///E:/clawproject/goldDigger/game/assets/"
   }
 }
-10:54:45.447 debug: Our import map(foo:/bar): {
+12:54:14.519 debug: Our import map(foo:/bar): {
   "imports": {
     "cc": "cce:/internal/x/cc",
     "db://internal/": "file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/",
     "db://assets/": "file:///E:/clawproject/goldDigger/game/assets/"
   }
 }
-10:54:45.449 debug: Pulling asset-db.
-10:54:45.457 debug: Fetch asset-db cost: 7.8356000000003405ms.
-10:54:45.459 debug: Build iteration starts.
-Number of accumulated asset changes: 26
+12:54:14.521 debug: Pulling asset-db.
+12:54:14.532 debug: Fetch asset-db cost: 10.979199999999764ms.
+12:54:14.534 debug: Build iteration starts.
+Number of accumulated asset changes: 27
 Feature changed: false
-10:54:45.460 debug: Target(editor) build started.
-10:54:45.466 debug: Detected change: cce:/internal/x/cc. Last mtime: Thu Jan 01 1970 08:00:12 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:10 GMT+0800 (中国标准时间)
-10:54:45.466 debug: Inspect cce:/internal/x/cc
-10:54:45.564 debug: transform url: 'cce:/internal/x/cc' costs: 98.10 ms
-10:54:45.567 debug: Resolve cce:/internal/x/cc-fu/base from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/base.
-10:54:45.567 debug: Resolve cce:/internal/x/cc-fu/gfx-webgl from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-webgl.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/gfx-webgl2 from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-webgl2.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/gfx-empty from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-empty.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/gfx-webgpu from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-webgpu.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/3d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/3d.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/animation from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/animation.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/skeletal-animation from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/skeletal-animation.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/2d.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/sorting from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/sorting.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/rich-text from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/rich-text.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/mask from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/mask.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/graphics from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/graphics.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/ui-skew from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/ui-skew.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/ui from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/ui.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/affine-transform from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/affine-transform.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/sorting-2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/sorting-2d.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/particle from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/particle.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/particle-2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/particle-2d.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/physics-framework from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-framework.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/physics-cannon from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-cannon.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/physics-physx from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-physx.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/physics-ammo from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-ammo.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/physics-builtin from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-builtin.
-10:54:45.568 debug: Resolve cce:/internal/x/cc-fu/physics-2d-framework from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-framework.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/physics-2d-box2d-jsb from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-box2d-jsb.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/physics-2d-box2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-box2d.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/physics-2d-builtin from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-builtin.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/physics-2d-box2d-wasm from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-box2d-wasm.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/intersection-2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/intersection-2d.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/primitive from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/primitive.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/profiler from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/profiler.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/geometry-renderer from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/geometry-renderer.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/audio from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/audio.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/video from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/video.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/xr from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/xr.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/light-probe from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/light-probe.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/terrain from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/terrain.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/webview from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/webview.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/tween from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/tween.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/tiled-map from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/tiled-map.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/vendor-google from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/vendor-google.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/spine from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/spine.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/dragon-bones from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/dragon-bones.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/custom-pipeline from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/custom-pipeline.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/custom-pipeline-post-process from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/custom-pipeline-post-process.
-10:54:45.569 debug: Resolve cce:/internal/x/cc-fu/legacy-pipeline from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/legacy-pipeline.
-10:54:45.570 debug: Detected change: cce:/internal/x/prerequisite-imports. Last mtime: Thu Jan 01 1970 08:00:17 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:10 GMT+0800 (中国标准时间)
-10:54:45.570 debug: Inspect cce:/internal/x/prerequisite-imports
-10:54:45.602 debug: transform url: 'cce:/internal/x/prerequisite-imports' costs: 32.10 ms
-10:54:45.606 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts.
-10:54:45.608 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
-10:54:45.610 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
-10:54:45.611 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
-10:54:45.612 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
-10:54:45.614 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts.
-10:54:45.614 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts.
-10:54:45.616 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
-10:54:45.616 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.617 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
-10:54:45.618 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
-10:54:45.618 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.619 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
-10:54:45.619 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
-10:54:45.620 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
-10:54:45.621 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
-10:54:45.621 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
-10:54:45.622 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
-10:54:45.622 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
-10:54:45.623 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
-10:54:45.624 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
-10:54:45.624 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
-10:54:45.625 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
-10:54:45.625 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
-10:54:45.626 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
-10:54:45.627 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.627 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.627 debug: Detected change: cce:/internal/code-quality/cr.mjs. Last mtime: Fri Dec 04 2026 16:21:25 GMT+0800 (中国标准时间), Current mtime: Mon Dec 07 2026 10:54:34 GMT+0800 (中国标准时间)
-10:54:45.627 debug: Inspect cce:/internal/code-quality/cr.mjs
-10:54:45.643 debug: transform url: 'cce:/internal/code-quality/cr.mjs' costs: 15.80 ms
-10:54:45.645 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
-10:54:45.645 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
-10:54:45.645 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
-10:54:45.645 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as external dependency cc/env.
-10:54:45.647 debug: Resolve ./builtin-pipeline-settings from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
-10:54:45.648 debug: Resolve ./builtin-pipeline-pass from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
-10:54:45.649 debug: Resolve ./builtin-pipeline from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
-10:54:45.649 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.650 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
-10:54:45.650 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
-10:54:45.650 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
-10:54:45.650 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as external dependency cc/env.
-10:54:45.651 debug: Resolve ./builtin-pipeline-types from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
-10:54:45.651 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
-10:54:45.651 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
-10:54:45.651 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
-10:54:45.652 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.652 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
-10:54:45.652 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
-10:54:45.652 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
-10:54:45.654 debug: Resolve ./builtin-pipeline-settings from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
-10:54:45.654 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as external dependency cc/env.
-10:54:45.654 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.654 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
-10:54:45.654 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
-10:54:45.654 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
-10:54:45.654 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as external dependency cc/env.
-10:54:45.655 debug: Resolve ./builtin-pipeline-types from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
-10:54:45.655 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
-10:54:45.655 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
-10:54:45.655 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
-10:54:45.656 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.656 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
-10:54:45.656 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
-10:54:45.656 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
-10:54:45.656 debug: Resolve ./core/Sfx from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
-10:54:45.657 debug: Resolve ./game/Models from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
-10:54:45.658 debug: Resolve ./ui/MatchScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
-10:54:45.658 debug: Resolve ./ui/LevelScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
-10:54:45.659 debug: Resolve ./ui/AltarScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
-10:54:45.660 debug: Resolve ./ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.660 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts as cce:/internal/x/cc.
-10:54:45.660 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.660 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as cce:/internal/x/cc.
-10:54:45.661 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.661 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.661 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as cce:/internal/x/cc.
-10:54:45.661 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.661 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts as cce:/internal/x/cc.
-10:54:45.661 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.661 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/x/cc.
-10:54:45.661 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/x/cc.
-10:54:45.662 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.663 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
-10:54:45.663 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.664 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
-10:54:45.664 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts as cce:/internal/x/cc.
-10:54:45.664 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
-10:54:45.664 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
-10:54:45.664 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
-10:54:45.664 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.664 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
-10:54:45.664 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
-10:54:45.664 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
-10:54:45.665 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.665 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.666 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
-10:54:45.666 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
-10:54:45.666 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
-10:54:45.666 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
-10:54:45.667 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.667 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.668 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
-10:54:45.669 debug: Resolve ../game/LevelState from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
-10:54:45.670 debug: Resolve ./MinerView from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
-10:54:45.670 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.670 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/x/cc.
-10:54:45.670 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/x/cc.
-10:54:45.671 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.671 debug: Resolve ../core/Events from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
-10:54:45.672 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
-10:54:45.673 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.673 debug: Resolve ./Hook from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
-10:54:45.674 debug: Resolve ./AI from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
-10:54:45.674 debug: Resolve ./Terrain from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
-10:54:45.675 debug: Resolve ./Effects from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
-10:54:45.676 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
-10:54:45.676 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.676 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts as cce:/internal/x/cc.
-10:54:45.676 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.676 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as cce:/internal/x/cc.
-10:54:45.677 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.678 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.678 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
-10:54:45.678 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.678 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
-10:54:45.678 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
-10:54:45.678 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
-10:54:45.679 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.679 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.680 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.680 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as cce:/internal/x/cc.
-10:54:45.680 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.681 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.681 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.681 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/x/cc.
-10:54:45.681 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/x/cc.
-10:54:45.682 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.683 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
-10:54:45.684 debug: Resolve ../ui/SpecialScenery from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
-10:54:45.684 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.684 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/x/cc.
-10:54:45.684 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/x/cc.
-10:54:45.685 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.685 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.685 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
-10:54:45.685 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
-10:54:45.685 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
-10:54:45.685 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.685 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.685 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
-10:54:45.685 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
-10:54:45.686 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
-10:54:45.686 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.687 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.687 debug: Resolve ../game/Hook from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
-10:54:45.688 debug: Resolve ./SpecialScenery from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
-10:54:45.688 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.688 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
-10:54:45.688 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
-10:54:45.688 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
-10:54:45.688 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
-10:54:45.689 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.689 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.690 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
-10:54:45.690 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.691 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
-10:54:45.692 debug: Resolve ../game/Effects from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
-10:54:45.692 debug: Resolve ./MinerView from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
-10:54:45.728 debug: Target(editor) ends with cost 267.32600000000093ms.
-10:54:45.728 debug: Target(preview) build started.
-10:54:45.731 debug: Detected change: cce:/internal/x/cc. Last mtime: Thu Jan 01 1970 08:00:12 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:10 GMT+0800 (中国标准时间)
-10:54:45.731 debug: Inspect cce:/internal/x/cc
-10:54:45.769 debug: transform url: 'cce:/internal/x/cc' costs: 37.20 ms
-10:54:45.771 debug: Resolve cce:/internal/x/cc-fu/2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/2d.
-10:54:45.771 debug: Resolve cce:/internal/x/cc-fu/sorting from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/sorting.
-10:54:45.771 debug: Resolve cce:/internal/x/cc-fu/affine-transform from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/affine-transform.
-10:54:45.771 debug: Resolve cce:/internal/x/cc-fu/animation from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/animation.
-10:54:45.771 debug: Resolve cce:/internal/x/cc-fu/audio from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/audio.
-10:54:45.771 debug: Resolve cce:/internal/x/cc-fu/base from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/base.
-10:54:45.771 debug: Resolve cce:/internal/x/cc-fu/custom-pipeline from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/custom-pipeline.
-10:54:45.772 debug: Resolve cce:/internal/x/cc-fu/dragon-bones from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/dragon-bones.
-10:54:45.772 debug: Resolve cce:/internal/x/cc-fu/gfx-webgl from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-webgl.
-10:54:45.772 debug: Resolve cce:/internal/x/cc-fu/gfx-webgl2 from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-webgl2.
-10:54:45.772 debug: Resolve cce:/internal/x/cc-fu/graphics from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/graphics.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/intersection-2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/intersection-2d.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/mask from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/mask.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/particle-2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/particle-2d.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/physics-2d-box2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-box2d.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/physics-2d-framework from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-framework.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/profiler from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/profiler.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/rich-text from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/rich-text.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/spine from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/spine.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/tiled-map from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/tiled-map.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/tween from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/tween.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/ui from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/ui.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/video from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/video.
-10:54:45.773 debug: Resolve cce:/internal/x/cc-fu/webview from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/webview.
-10:54:45.773 debug: Detected change: cce:/internal/x/prerequisite-imports. Last mtime: Thu Jan 01 1970 08:00:17 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:11 GMT+0800 (中国标准时间)
-10:54:45.773 debug: Inspect cce:/internal/x/prerequisite-imports
-10:54:45.792 debug: transform url: 'cce:/internal/x/prerequisite-imports' costs: 18.50 ms
-10:54:45.794 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts.
-10:54:45.795 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
-10:54:45.796 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
-10:54:45.797 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
-10:54:45.799 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
-10:54:45.800 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts.
-10:54:45.801 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts.
-10:54:45.802 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
-10:54:45.802 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.803 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
-10:54:45.804 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
-10:54:45.804 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.805 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
-10:54:45.805 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
-10:54:45.806 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
-10:54:45.807 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
-10:54:45.807 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
-10:54:45.808 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
-10:54:45.809 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
-10:54:45.810 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
-10:54:45.810 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
-10:54:45.811 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
-10:54:45.811 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
-10:54:45.812 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
-10:54:45.812 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
-10:54:45.813 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.813 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.813 debug: Detected change: cce:/internal/code-quality/cr.mjs. Last mtime: Fri Dec 04 2026 16:21:25 GMT+0800 (中国标准时间), Current mtime: Mon Dec 07 2026 10:54:34 GMT+0800 (中国标准时间)
-10:54:45.813 debug: Inspect cce:/internal/code-quality/cr.mjs
-10:54:45.832 debug: transform url: 'cce:/internal/code-quality/cr.mjs' costs: 19.00 ms
-10:54:45.834 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
-10:54:45.835 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
-10:54:45.835 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
-10:54:45.835 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as external dependency cc/env.
-10:54:45.837 debug: Resolve ./builtin-pipeline-settings from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
-10:54:45.838 debug: Resolve ./builtin-pipeline-pass from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
-10:54:45.839 debug: Resolve ./builtin-pipeline from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
-10:54:45.839 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.839 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
-10:54:45.839 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
-10:54:45.840 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
-10:54:45.840 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as external dependency cc/env.
-10:54:45.841 debug: Resolve ./builtin-pipeline-types from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
-10:54:45.841 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
-10:54:45.841 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
-10:54:45.841 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
-10:54:45.841 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.841 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
-10:54:45.841 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
-10:54:45.841 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
-10:54:45.842 debug: Resolve ./builtin-pipeline-settings from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
-10:54:45.843 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as external dependency cc/env.
-10:54:45.843 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.843 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
-10:54:45.843 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
-10:54:45.843 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
-10:54:45.843 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as external dependency cc/env.
-10:54:45.844 debug: Resolve ./builtin-pipeline-types from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
-10:54:45.844 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
-10:54:45.844 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
-10:54:45.844 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
-10:54:45.844 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.844 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
-10:54:45.844 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
-10:54:45.845 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
-10:54:45.845 debug: Resolve ./core/Sfx from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
-10:54:45.846 debug: Resolve ./game/Models from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
-10:54:45.846 debug: Resolve ./ui/MatchScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
-10:54:45.847 debug: Resolve ./ui/LevelScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
-10:54:45.848 debug: Resolve ./ui/AltarScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
-10:54:45.848 debug: Resolve ./ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.849 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts as cce:/internal/x/cc.
-10:54:45.849 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.849 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as cce:/internal/x/cc.
-10:54:45.850 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.850 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.850 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as cce:/internal/x/cc.
-10:54:45.851 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.851 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts as cce:/internal/x/cc.
-10:54:45.851 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.851 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/x/cc.
-10:54:45.851 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/x/cc.
-10:54:45.852 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.853 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
-10:54:45.854 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.854 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
-10:54:45.854 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts as cce:/internal/x/cc.
-10:54:45.854 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
-10:54:45.855 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
-10:54:45.855 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
-10:54:45.855 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.855 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
-10:54:45.855 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
-10:54:45.855 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
-10:54:45.856 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.856 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.856 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
-10:54:45.856 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
-10:54:45.856 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
-10:54:45.856 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
-10:54:45.857 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.857 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.858 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
-10:54:45.859 debug: Resolve ../game/LevelState from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
-10:54:45.860 debug: Resolve ./MinerView from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
-10:54:45.860 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.860 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/x/cc.
-10:54:45.860 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/x/cc.
-10:54:45.861 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.861 debug: Resolve ../core/Events from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
-10:54:45.862 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
-10:54:45.863 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.864 debug: Resolve ./Hook from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
-10:54:45.864 debug: Resolve ./AI from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
-10:54:45.865 debug: Resolve ./Terrain from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
-10:54:45.865 debug: Resolve ./Effects from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
-10:54:45.866 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
-10:54:45.867 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.867 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts as cce:/internal/x/cc.
-10:54:45.867 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.868 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as cce:/internal/x/cc.
-10:54:45.868 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.869 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.870 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
-10:54:45.870 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.870 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
-10:54:45.870 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
-10:54:45.870 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
-10:54:45.871 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.871 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.871 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.871 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as cce:/internal/x/cc.
-10:54:45.872 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.873 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.873 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.873 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/x/cc.
-10:54:45.873 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/x/cc.
-10:54:45.874 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.874 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
-10:54:45.875 debug: Resolve ../ui/SpecialScenery from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
-10:54:45.875 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.875 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/x/cc.
-10:54:45.875 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/x/cc.
-10:54:45.876 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.876 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.876 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
-10:54:45.876 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
-10:54:45.876 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
-10:54:45.877 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.877 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.877 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
-10:54:45.877 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
-10:54:45.877 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
-10:54:45.878 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.878 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.879 debug: Resolve ../game/Hook from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
-10:54:45.879 debug: Resolve ./SpecialScenery from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
-10:54:45.879 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/code-quality/cr.mjs.
-10:54:45.879 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
-10:54:45.879 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
-10:54:45.879 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
-10:54:45.879 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
-10:54:45.880 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:45.881 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:45.881 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
-10:54:45.882 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:45.882 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
-10:54:45.884 debug: Resolve ../game/Effects from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
-10:54:45.884 debug: Resolve ./MinerView from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
-10:54:45.907 debug: Target(preview) ends with cost 178.81670000000122ms.
-10:54:47.387 debug: Pulling asset-db.
-10:54:47.913 debug: Fetch asset-db cost: 526.1352999999999ms.
-10:54:47.917 debug: Build iteration starts.
-Number of accumulated asset changes: 26
+12:54:14.535 debug: Target(editor) build started.
+12:54:14.541 debug: Detected change: cce:/internal/x/cc. Last mtime: Thu Jan 01 1970 08:00:10 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:11 GMT+0800 (中国标准时间)
+12:54:14.541 debug: Inspect cce:/internal/x/cc
+12:54:14.630 debug: transform url: 'cce:/internal/x/cc' costs: 89.00 ms
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/base from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/base.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/gfx-webgl from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-webgl.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/gfx-webgl2 from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-webgl2.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/gfx-empty from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-empty.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/gfx-webgpu from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-webgpu.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/3d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/3d.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/animation from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/animation.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/skeletal-animation from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/skeletal-animation.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/2d.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/sorting from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/sorting.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/rich-text from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/rich-text.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/mask from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/mask.
+12:54:14.633 debug: Resolve cce:/internal/x/cc-fu/graphics from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/graphics.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/ui-skew from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/ui-skew.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/ui from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/ui.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/affine-transform from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/affine-transform.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/sorting-2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/sorting-2d.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/particle from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/particle.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/particle-2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/particle-2d.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/physics-framework from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-framework.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/physics-cannon from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-cannon.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/physics-physx from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-physx.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/physics-ammo from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-ammo.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/physics-builtin from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-builtin.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/physics-2d-framework from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-framework.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/physics-2d-box2d-jsb from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-box2d-jsb.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/physics-2d-box2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-box2d.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/physics-2d-builtin from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-builtin.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/physics-2d-box2d-wasm from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-box2d-wasm.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/intersection-2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/intersection-2d.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/primitive from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/primitive.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/profiler from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/profiler.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/geometry-renderer from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/geometry-renderer.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/audio from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/audio.
+12:54:14.634 debug: Resolve cce:/internal/x/cc-fu/video from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/video.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/xr from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/xr.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/light-probe from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/light-probe.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/terrain from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/terrain.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/webview from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/webview.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/tween from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/tween.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/tiled-map from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/tiled-map.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/vendor-google from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/vendor-google.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/spine from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/spine.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/dragon-bones from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/dragon-bones.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/custom-pipeline from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/custom-pipeline.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/custom-pipeline-post-process from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/custom-pipeline-post-process.
+12:54:14.635 debug: Resolve cce:/internal/x/cc-fu/legacy-pipeline from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/legacy-pipeline.
+12:54:14.635 debug: Detected change: cce:/internal/x/prerequisite-imports. Last mtime: Thu Jan 01 1970 08:00:15 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:11 GMT+0800 (中国标准时间)
+12:54:14.635 debug: Inspect cce:/internal/x/prerequisite-imports
+12:54:14.665 debug: transform url: 'cce:/internal/x/prerequisite-imports' costs: 29.80 ms
+12:54:14.668 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts.
+12:54:14.669 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
+12:54:14.671 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
+12:54:14.672 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
+12:54:14.674 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
+12:54:14.676 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts.
+12:54:14.677 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts.
+12:54:14.677 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
+12:54:14.678 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:14.679 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
+12:54:14.679 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
+12:54:14.680 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:14.681 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
+12:54:14.681 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
+12:54:14.682 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
+12:54:14.682 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
+12:54:14.683 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
+12:54:14.683 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
+12:54:14.684 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
+12:54:14.685 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts.
+12:54:14.685 debug: Detected change: file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts. Last mtime: Tue Dec 08 2026 12:20:22 GMT+0800 (中国标准时间)@b8f47f0e-2f4a-4c56-9e65-9d1b0c8f7a31, Current mtime: Tue Dec 08 2026 12:53:42 GMT+0800 (中国标准时间)@b8f47f0e-2f4a-4c56-9e65-9d1b0c8f7a31
+12:54:14.685 debug: Inspect file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts
+12:54:14.781 debug: transform url: 'file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts' costs: 96.00 ms
+12:54:14.784 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
+12:54:14.786 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
+12:54:14.787 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
+12:54:14.788 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
+12:54:14.789 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
+12:54:14.790 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
+12:54:14.791 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.792 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.792 debug: Detected change: cce:/internal/code-quality/cr.mjs. Last mtime: Tue Dec 08 2026 12:37:39 GMT+0800 (中国标准时间), Current mtime: Tue Dec 08 2026 12:54:03 GMT+0800 (中国标准时间)
+12:54:14.792 debug: Inspect cce:/internal/code-quality/cr.mjs
+12:54:14.811 debug: transform url: 'cce:/internal/code-quality/cr.mjs' costs: 18.90 ms
+12:54:14.813 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
+12:54:14.814 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
+12:54:14.814 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
+12:54:14.814 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as external dependency cc/env.
+12:54:14.817 debug: Resolve ./builtin-pipeline-settings from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
+12:54:14.819 debug: Resolve ./builtin-pipeline-pass from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
+12:54:14.821 debug: Resolve ./builtin-pipeline from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
+12:54:14.821 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.822 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
+12:54:14.822 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
+12:54:14.822 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
+12:54:14.822 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as external dependency cc/env.
+12:54:14.824 debug: Resolve ./builtin-pipeline-types from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
+12:54:14.825 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
+12:54:14.825 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
+12:54:14.825 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
+12:54:14.826 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.826 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
+12:54:14.826 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
+12:54:14.826 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
+12:54:14.829 debug: Resolve ./builtin-pipeline-settings from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
+12:54:14.829 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as external dependency cc/env.
+12:54:14.829 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.829 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
+12:54:14.829 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
+12:54:14.829 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
+12:54:14.829 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as external dependency cc/env.
+12:54:14.832 debug: Resolve ./builtin-pipeline-types from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
+12:54:14.832 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
+12:54:14.832 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
+12:54:14.832 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
+12:54:14.832 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.833 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
+12:54:14.833 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
+12:54:14.833 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
+12:54:14.834 debug: Resolve ./core/Sfx from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
+12:54:14.835 debug: Resolve ./game/Models from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
+12:54:14.836 debug: Resolve ./ui/MatchScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
+12:54:14.838 debug: Resolve ./ui/LevelScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
+12:54:14.839 debug: Resolve ./ui/AltarScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
+12:54:14.840 debug: Resolve ./ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.841 debug: Resolve ./ui/AdService from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts.
+12:54:14.842 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts as cce:/internal/x/cc.
+12:54:14.842 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.842 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as cce:/internal/x/cc.
+12:54:14.843 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:14.843 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.843 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as cce:/internal/x/cc.
+12:54:14.844 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:14.844 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts as cce:/internal/x/cc.
+12:54:14.844 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.844 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/x/cc.
+12:54:14.844 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/x/cc.
+12:54:14.845 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:14.847 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
+12:54:14.848 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.848 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
+12:54:14.849 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts as cce:/internal/x/cc.
+12:54:14.849 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
+12:54:14.849 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
+12:54:14.849 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
+12:54:14.849 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.849 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
+12:54:14.849 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
+12:54:14.849 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
+12:54:14.850 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.850 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.850 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
+12:54:14.850 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
+12:54:14.851 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
+12:54:14.851 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
+12:54:14.852 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:14.852 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.853 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
+12:54:14.854 debug: Resolve ../game/LevelState from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
+12:54:14.855 debug: Resolve ../game/Hook from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
+12:54:14.855 debug: Resolve ./MinerView from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
+12:54:14.856 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.856 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/x/cc.
+12:54:14.856 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/x/cc.
+12:54:14.856 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/x/cc.
+12:54:14.857 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:14.858 debug: Resolve ../core/Events from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
+12:54:14.860 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
+12:54:14.860 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:14.862 debug: Resolve ./Hook from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
+12:54:14.863 debug: Resolve ./AI from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
+12:54:14.864 debug: Resolve ./Terrain from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
+12:54:14.864 debug: Resolve ./Effects from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
+12:54:14.865 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
+12:54:14.866 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.866 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts as cce:/internal/x/cc.
+12:54:14.866 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.866 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as cce:/internal/x/cc.
+12:54:14.867 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:14.867 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:14.868 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
+12:54:14.868 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.868 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
+12:54:14.869 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
+12:54:14.869 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
+12:54:14.870 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.870 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:14.871 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.871 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as cce:/internal/x/cc.
+12:54:14.871 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:14.873 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:14.873 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.873 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/x/cc.
+12:54:14.873 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/x/cc.
+12:54:14.874 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.876 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
+12:54:14.877 debug: Resolve ../ui/SpecialScenery from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
+12:54:14.877 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.877 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/x/cc.
+12:54:14.877 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/x/cc.
+12:54:14.878 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.878 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.878 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
+12:54:14.878 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
+12:54:14.878 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
+12:54:14.879 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.880 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.880 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
+12:54:14.880 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
+12:54:14.880 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
+12:54:14.881 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.882 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:14.883 debug: Resolve ../game/Hook from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
+12:54:14.884 debug: Resolve ./SpecialScenery from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
+12:54:14.884 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.885 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
+12:54:14.885 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
+12:54:14.885 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
+12:54:14.885 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
+12:54:14.886 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:14.886 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:14.887 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
+12:54:14.888 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.888 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
+12:54:14.889 debug: Resolve ../game/Effects from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
+12:54:14.890 debug: Resolve ./MinerView from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
+12:54:14.890 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts as cce:/internal/code-quality/cr.mjs.
+12:54:14.890 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts as cce:/internal/x/cc.
+12:54:14.890 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts as cce:/internal/x/cc.
+12:54:14.891 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts as cce:/internal/x/cc.
+12:54:14.893 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:14.921 debug: Target(editor) ends with cost 385.65639999999985ms.
+12:54:14.921 debug: Target(preview) build started.
+12:54:14.927 debug: Detected change: cce:/internal/x/cc. Last mtime: Thu Jan 01 1970 08:00:10 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:11 GMT+0800 (中国标准时间)
+12:54:14.927 debug: Inspect cce:/internal/x/cc
+12:54:14.997 debug: transform url: 'cce:/internal/x/cc' costs: 69.90 ms
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/2d.
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/sorting from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/sorting.
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/affine-transform from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/affine-transform.
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/animation from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/animation.
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/audio from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/audio.
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/base from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/base.
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/custom-pipeline from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/custom-pipeline.
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/dragon-bones from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/dragon-bones.
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/gfx-webgl from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-webgl.
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/gfx-webgl2 from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/gfx-webgl2.
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/graphics from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/graphics.
+12:54:14.999 debug: Resolve cce:/internal/x/cc-fu/intersection-2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/intersection-2d.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/mask from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/mask.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/particle-2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/particle-2d.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/physics-2d-box2d from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-box2d.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/physics-2d-framework from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/physics-2d-framework.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/profiler from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/profiler.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/rich-text from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/rich-text.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/spine from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/spine.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/tiled-map from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/tiled-map.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/tween from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/tween.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/ui from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/ui.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/video from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/video.
+12:54:15.000 debug: Resolve cce:/internal/x/cc-fu/webview from cce:/internal/x/cc as external dependency cce:/internal/x/cc-fu/webview.
+12:54:15.000 debug: Detected change: cce:/internal/x/prerequisite-imports. Last mtime: Thu Jan 01 1970 08:00:15 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:11 GMT+0800 (中国标准时间)
+12:54:15.000 debug: Inspect cce:/internal/x/prerequisite-imports
+12:54:15.023 debug: transform url: 'cce:/internal/x/prerequisite-imports' costs: 22.20 ms
+12:54:15.027 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts.
+12:54:15.029 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
+12:54:15.031 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
+12:54:15.032 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
+12:54:15.034 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
+12:54:15.035 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts.
+12:54:15.036 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts.
+12:54:15.036 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
+12:54:15.037 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:15.037 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
+12:54:15.038 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
+12:54:15.038 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:15.040 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
+12:54:15.040 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
+12:54:15.041 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
+12:54:15.042 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
+12:54:15.043 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
+12:54:15.044 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
+12:54:15.044 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
+12:54:15.045 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts.
+12:54:15.045 debug: Detected change: file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts. Last mtime: Tue Dec 08 2026 12:20:22 GMT+0800 (中国标准时间)@b8f47f0e-2f4a-4c56-9e65-9d1b0c8f7a31, Current mtime: Tue Dec 08 2026 12:53:42 GMT+0800 (中国标准时间)@b8f47f0e-2f4a-4c56-9e65-9d1b0c8f7a31
+12:54:15.045 debug: Inspect file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts
+12:54:15.131 debug: transform url: 'file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts' costs: 85.80 ms
+12:54:15.134 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
+12:54:15.135 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
+12:54:15.136 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
+12:54:15.137 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
+12:54:15.138 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
+12:54:15.139 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
+12:54:15.140 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.140 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.140 debug: Detected change: cce:/internal/code-quality/cr.mjs. Last mtime: Tue Dec 08 2026 12:37:39 GMT+0800 (中国标准时间), Current mtime: Tue Dec 08 2026 12:54:03 GMT+0800 (中国标准时间)
+12:54:15.140 debug: Inspect cce:/internal/code-quality/cr.mjs
+12:54:15.162 debug: transform url: 'cce:/internal/code-quality/cr.mjs' costs: 21.00 ms
+12:54:15.163 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
+12:54:15.163 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
+12:54:15.163 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as cce:/internal/x/cc.
+12:54:15.163 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as external dependency cc/env.
+12:54:15.165 debug: Resolve ./builtin-pipeline-settings from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
+12:54:15.166 debug: Resolve ./builtin-pipeline-pass from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
+12:54:15.167 debug: Resolve ./builtin-pipeline from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
+12:54:15.167 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.168 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
+12:54:15.168 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
+12:54:15.168 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as cce:/internal/x/cc.
+12:54:15.168 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as external dependency cc/env.
+12:54:15.169 debug: Resolve ./builtin-pipeline-types from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
+12:54:15.169 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
+12:54:15.169 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
+12:54:15.169 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts as cce:/internal/x/cc.
+12:54:15.169 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.169 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
+12:54:15.169 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
+12:54:15.169 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as cce:/internal/x/cc.
+12:54:15.173 debug: Resolve ./builtin-pipeline-settings from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
+12:54:15.173 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts as external dependency cc/env.
+12:54:15.173 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.173 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
+12:54:15.173 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
+12:54:15.173 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as cce:/internal/x/cc.
+12:54:15.173 debug: Resolve cc/env from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as external dependency cc/env.
+12:54:15.176 debug: Resolve ./builtin-pipeline-types from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
+12:54:15.176 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
+12:54:15.176 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
+12:54:15.176 debug: Resolve cc from file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts as cce:/internal/x/cc.
+12:54:15.176 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.176 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
+12:54:15.176 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
+12:54:15.176 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as cce:/internal/x/cc.
+12:54:15.177 debug: Resolve ./core/Sfx from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
+12:54:15.178 debug: Resolve ./game/Models from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
+12:54:15.178 debug: Resolve ./ui/MatchScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
+12:54:15.179 debug: Resolve ./ui/LevelScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
+12:54:15.180 debug: Resolve ./ui/AltarScreen from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
+12:54:15.180 debug: Resolve ./ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.181 debug: Resolve ./ui/AdService from file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts.
+12:54:15.181 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts as cce:/internal/x/cc.
+12:54:15.182 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.182 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as cce:/internal/x/cc.
+12:54:15.182 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:15.182 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.182 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as cce:/internal/x/cc.
+12:54:15.183 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:15.183 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts as cce:/internal/x/cc.
+12:54:15.183 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.183 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/x/cc.
+12:54:15.183 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as cce:/internal/x/cc.
+12:54:15.184 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:15.185 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
+12:54:15.186 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.186 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
+12:54:15.186 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts as cce:/internal/x/cc.
+12:54:15.186 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
+12:54:15.187 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
+12:54:15.187 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts as cce:/internal/x/cc.
+12:54:15.187 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.187 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
+12:54:15.187 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
+12:54:15.187 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as cce:/internal/x/cc.
+12:54:15.188 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.188 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.188 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
+12:54:15.188 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
+12:54:15.188 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
+12:54:15.188 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as cce:/internal/x/cc.
+12:54:15.189 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:15.189 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.190 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
+12:54:15.191 debug: Resolve ../game/LevelState from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
+12:54:15.192 debug: Resolve ../game/Hook from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
+12:54:15.192 debug: Resolve ./MinerView from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
+12:54:15.192 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.192 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/x/cc.
+12:54:15.193 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/x/cc.
+12:54:15.193 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as cce:/internal/x/cc.
+12:54:15.193 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:15.194 debug: Resolve ../core/Events from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
+12:54:15.195 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
+12:54:15.195 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:15.196 debug: Resolve ./Hook from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
+12:54:15.197 debug: Resolve ./AI from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
+12:54:15.197 debug: Resolve ./Terrain from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
+12:54:15.198 debug: Resolve ./Effects from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
+12:54:15.199 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
+12:54:15.199 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.199 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts as cce:/internal/x/cc.
+12:54:15.200 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.200 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as cce:/internal/x/cc.
+12:54:15.201 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:15.201 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:15.202 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
+12:54:15.202 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.202 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
+12:54:15.202 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
+12:54:15.202 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as cce:/internal/x/cc.
+12:54:15.203 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.203 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:15.203 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.203 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as cce:/internal/x/cc.
+12:54:15.204 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:15.205 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:15.205 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.205 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/x/cc.
+12:54:15.205 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as cce:/internal/x/cc.
+12:54:15.206 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.206 debug: Resolve ./ItemView from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
+12:54:15.207 debug: Resolve ../ui/SpecialScenery from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
+12:54:15.207 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.207 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/x/cc.
+12:54:15.207 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as cce:/internal/x/cc.
+12:54:15.209 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.209 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.209 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
+12:54:15.209 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
+12:54:15.209 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as cce:/internal/x/cc.
+12:54:15.210 debug: Resolve ../ui/UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.210 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.210 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
+12:54:15.210 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
+12:54:15.210 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as cce:/internal/x/cc.
+12:54:15.211 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.211 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:15.212 debug: Resolve ../game/Hook from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
+12:54:15.213 debug: Resolve ./SpecialScenery from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
+12:54:15.213 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.213 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
+12:54:15.213 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
+12:54:15.213 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
+12:54:15.213 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as cce:/internal/x/cc.
+12:54:15.214 debug: Resolve ../data/Config from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:15.215 debug: Resolve ../core/Mathx from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:15.216 debug: Resolve ../core/Rng from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
+12:54:15.216 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.217 debug: Resolve ./Screens from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
+12:54:15.217 debug: Resolve ../game/Effects from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
+12:54:15.218 debug: Resolve ./MinerView from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
+12:54:15.218 debug: Resolve cce:/internal/code-quality/cr.mjs from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts as cce:/internal/code-quality/cr.mjs.
+12:54:15.218 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts as cce:/internal/x/cc.
+12:54:15.218 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts as cce:/internal/x/cc.
+12:54:15.218 debug: Resolve cc from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts as cce:/internal/x/cc.
+12:54:15.219 debug: Resolve ./UiKit from file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:15.246 debug: Target(preview) ends with cost 324.7479000000003ms.
+12:54:16.881 debug: Pulling asset-db.
+12:54:17.443 debug: Fetch asset-db cost: 561.2811999999994ms.
+12:54:17.448 debug: Build iteration starts.
+Number of accumulated asset changes: 27
 Feature changed: false
-10:54:47.917 debug: Target(editor) build started.
-10:54:47.921 debug: Detected change: cce:/internal/x/prerequisite-imports. Last mtime: Thu Jan 01 1970 08:00:10 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:13 GMT+0800 (中国标准时间)
-10:54:47.921 debug: Inspect cce:/internal/x/prerequisite-imports
-10:54:47.939 debug: transform url: 'cce:/internal/x/prerequisite-imports' costs: 18.40 ms
-10:54:47.942 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts.
-10:54:47.943 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
-10:54:47.944 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
-10:54:47.945 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
-10:54:47.946 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
-10:54:47.947 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts.
-10:54:47.948 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts.
-10:54:47.949 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
-10:54:47.949 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:47.951 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
-10:54:47.952 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
-10:54:47.957 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:47.958 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
-10:54:47.959 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
-10:54:47.960 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
-10:54:47.961 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
-10:54:47.961 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
-10:54:47.962 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
-10:54:47.963 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
-10:54:47.964 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
-10:54:47.965 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
-10:54:47.966 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
-10:54:47.967 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
-10:54:47.968 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
-10:54:47.969 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
-10:54:47.969 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:47.995 debug: Target(editor) ends with cost 77.94959999999992ms.
-10:54:47.996 debug: Target(preview) build started.
-10:54:48.002 debug: Detected change: cce:/internal/x/prerequisite-imports. Last mtime: Thu Jan 01 1970 08:00:11 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:13 GMT+0800 (中国标准时间)
-10:54:48.002 debug: Inspect cce:/internal/x/prerequisite-imports
-10:54:48.024 debug: transform url: 'cce:/internal/x/prerequisite-imports' costs: 21.90 ms
-10:54:48.028 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts.
-10:54:48.030 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
-10:54:48.032 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
-10:54:48.033 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
-10:54:48.035 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
-10:54:48.038 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts.
-10:54:48.039 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts.
-10:54:48.039 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
-10:54:48.040 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
-10:54:48.041 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
-10:54:48.042 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
-10:54:48.043 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
-10:54:48.044 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
-10:54:48.045 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
-10:54:48.045 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
-10:54:48.046 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
-10:54:48.047 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
-10:54:48.048 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
-10:54:48.048 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
-10:54:48.049 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
-10:54:48.050 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
-10:54:48.051 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
-10:54:48.052 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
-10:54:48.053 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
-10:54:48.054 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
-10:54:48.055 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
-10:54:48.114 debug: Target(preview) ends with cost 116.05450000000019ms.
+12:54:17.449 debug: Target(editor) build started.
+12:54:17.452 debug: Detected change: cce:/internal/x/prerequisite-imports. Last mtime: Thu Jan 01 1970 08:00:11 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:14 GMT+0800 (中国标准时间)
+12:54:17.452 debug: Inspect cce:/internal/x/prerequisite-imports
+12:54:17.471 debug: transform url: 'cce:/internal/x/prerequisite-imports' costs: 19.10 ms
+12:54:17.474 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts.
+12:54:17.476 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
+12:54:17.478 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
+12:54:17.479 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
+12:54:17.480 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
+12:54:17.482 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts.
+12:54:17.483 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts.
+12:54:17.484 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
+12:54:17.485 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:17.486 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
+12:54:17.487 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
+12:54:17.488 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:17.489 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
+12:54:17.490 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
+12:54:17.491 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
+12:54:17.492 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
+12:54:17.493 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
+12:54:17.494 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
+12:54:17.495 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
+12:54:17.496 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts.
+12:54:17.497 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
+12:54:17.498 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
+12:54:17.499 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
+12:54:17.500 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
+12:54:17.501 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
+12:54:17.502 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
+12:54:17.502 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:17.536 debug: Target(editor) ends with cost 86.93229999999858ms.
+12:54:17.536 debug: Target(preview) build started.
+12:54:17.539 debug: Detected change: cce:/internal/x/prerequisite-imports. Last mtime: Thu Jan 01 1970 08:00:11 GMT+0800 (中国标准时间), Current mtime: Thu Jan 01 1970 08:00:14 GMT+0800 (中国标准时间)
+12:54:17.539 debug: Inspect cce:/internal/x/prerequisite-imports
+12:54:17.553 debug: transform url: 'cce:/internal/x/prerequisite-imports' costs: 14.40 ms
+12:54:17.556 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts.
+12:54:17.558 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts.
+12:54:17.561 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts.
+12:54:17.562 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts.
+12:54:17.563 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts.
+12:54:17.564 debug: Resolve file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts from cce:/internal/x/prerequisite-imports as file:///C:/ProgramData/cocos/editors/Creator/3.8.8/resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts.
+12:54:17.564 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/Main.ts.
+12:54:17.565 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Events.ts.
+12:54:17.565 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Mathx.ts.
+12:54:17.566 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Rng.ts.
+12:54:17.567 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/core/Sfx.ts.
+12:54:17.567 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/data/Config.ts.
+12:54:17.569 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/AI.ts.
+12:54:17.569 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Effects.ts.
+12:54:17.570 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Hook.ts.
+12:54:17.571 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/ItemView.ts.
+12:54:17.572 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/LevelState.ts.
+12:54:17.572 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Models.ts.
+12:54:17.573 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/game/Terrain.ts.
+12:54:17.574 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AdService.ts.
+12:54:17.574 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/AltarScreen.ts.
+12:54:17.575 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/LevelScreen.ts.
+12:54:17.576 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MatchScreen.ts.
+12:54:17.577 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/MinerView.ts.
+12:54:17.578 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/Screens.ts.
+12:54:17.579 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/SpecialScenery.ts.
+12:54:17.580 debug: Resolve file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts from cce:/internal/x/prerequisite-imports as file:///E:/clawproject/goldDigger/game/assets/scripts/ui/UiKit.ts.
+12:54:17.608 debug: Target(preview) ends with cost 72.10690000000068ms.

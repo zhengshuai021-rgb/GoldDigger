@@ -351,42 +351,42 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     const m = h.miner;
     const tip = (_crd && tipPosOf === void 0 ? (_reportPossibleCrUseOftipPosOf({
       error: Error()
-    }), tipPosOf) : tipPosOf)(h); // 金甲虫寻的与岩浆虫扰动都显示蜿蜒钩链。
+    }), tipPosOf) : tipPosOf)(h); // 特殊道具直接描绘钩头实际经过的路径，伸出和拉回都不会切换成假曲线或直线。
 
     const hh = h;
+    const path = hh.pathPoints;
 
-    if (hh.homingTarget || wormActive && h.state === 'extend') {
-      const amp = 26;
-      const steps = 18;
-      let prevX = m.pivotX,
-          prevY = m.pivotY;
+    if (h.state !== 'swing' && path && path.length > 1) {
+      let remaining = h.len;
+      g.moveTo(path[0].x, path[0].y);
 
-      for (let i = 1; i <= steps; i++) {
-        const t = i / steps;
-        const lx = m.pivotX + (tip.x - m.pivotX) * t;
-        const ly = m.pivotY + (tip.y - m.pivotY) * t;
-        const dx = tip.x - m.pivotX,
-              dy = tip.y - m.pivotY;
-        const dl = Math.hypot(dx, dy) || 1;
-        const off = Math.sin(t * 14 - (hh.homingDist || 0) * 0.02) * amp * Math.sin(t * Math.PI);
-        const nx = -dy / dl,
-              ny = dx / dl;
-        const px = lx + nx * off;
-        const py = ly + ny * off;
-        g.moveTo(prevX, prevY);
-        g.lineTo(px, py);
-        prevX = px;
-        prevY = py;
+      for (let i = 1; i < path.length && remaining > 0; i++) {
+        const a = path[i - 1],
+              b = path[i];
+        const dx = b.x - a.x,
+              dy = b.y - a.y;
+        const seg = Math.hypot(dx, dy);
+        if (seg <= 1e-6) continue;
+
+        if (remaining < seg) {
+          const t = remaining / seg;
+          g.lineTo(a.x + dx * t, a.y + dy * t);
+          remaining = 0;
+        } else {
+          g.lineTo(b.x, b.y);
+          remaining -= seg;
+        }
       }
 
+      g.lineTo(tip.x, tip.y);
+      const wormPath = hh.pathKind ? hh.pathKind === 'worm' : wormActive;
       g.lineWidth = 2.5;
       g.strokeColor = (_crd && UiKit === void 0 ? (_reportPossibleCrUseOfUiKit({
         error: Error()
-      }), UiKit) : UiKit).color(wormActive ? '#FF8A5A' : '#FFD24A');
+      }), UiKit) : UiKit).color(wormPath ? '#FF8A5A' : '#FFD24A');
       g.stroke();
       drawHookHead(g, h, tip, headKind, clawLayers, clawBase);
     } else {
-      // 直线链
       g.moveTo(m.pivotX, m.pivotY);
       g.lineTo(tip.x, tip.y);
       g.lineWidth = 2.5;
